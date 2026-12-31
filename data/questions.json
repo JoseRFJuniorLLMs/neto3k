@@ -838,5 +838,845 @@
     ],
     "answer": 0,
     "explanation": "A avaliação determina prazos e destinação com base no valor documental."
+  },
+  {
+    "id": "Q061",
+    "answer": 4,
+    "explanation": "“Mas” é conjunção adversativa: a segunda oração contrasta com a expectativa criada pela primeira.",
+    "options": [
+      "conclusão",
+      "condição",
+      "finalidade",
+      "causa",
+      "contraste"
+    ],
+    "question": "Em “A procura caiu, mas a fila continuou longa”, a conjunção “mas” expressa ideia de:",
+    "subject": "Português"
+  },
+  {
+    "id": "Q062",
+    "answer": 2,
+    "explanation": "Haver com sentido de existir é impessoal e fica na terceira pessoa do singular: há dois anexos.",
+    "options": [
+      "Hão dois anexos no processo.",
+      "Haviam dois anexos no processo.",
+      "Há dois anexos no processo.",
+      "Deve haverem dois anexos no processo.",
+      "Houveram dois anexos no processo."
+    ],
+    "question": "Assinale a frase em que o verbo “haver” está empregado corretamente.",
+    "subject": "Português"
+  },
+  {
+    "id": "Q063",
+    "answer": 1,
+    "explanation": "Responder exige a preposição “a” e “diretora” vem determinada pelo artigo “a”; a junção forma “à”.",
+    "options": [
+      "preposição “a” com a palavra “diretora”",
+      "preposição “a” com artigo “a”",
+      "artigo “a” com artigo “a”",
+      "verbo com artigo definido",
+      "preposição “a” com pronome “a”"
+    ],
+    "question": "Em “A equipe respondeu à diretora”, ocorre crase porque há a junção de:",
+    "subject": "Português"
+  },
+  {
+    "id": "Q064",
+    "answer": 0,
+    "explanation": "Palavras negativas como “nunca” atraem o pronome para antes do verbo (próclise).",
+    "options": [
+      "Nunca me entregaram o documento.",
+      "Entregaram-me nunca o documento.",
+      "Não me entregaram nunca-me o documento.",
+      "Me entregaram nunca o documento.",
+      "Não entregaram-me o documento."
+    ],
+    "question": "Assinale a alternativa com colocação pronominal adequada.",
+    "subject": "Português"
+  },
+  {
+    "id": "Q065",
+    "answer": 0,
+    "explanation": "São parônimos: grafia e pronúncia parecidas, sentidos diferentes — descrição é ato de descrever; discrição é qualidade de ser discreto.",
+    "options": [
+      "parônimos",
+      "homônimos perfeitos",
+      "sinônimos",
+      "antônimos",
+      "hiperônimos"
+    ],
+    "question": "As palavras “descrição” e “discrição” são exemplos de:",
+    "subject": "Português"
+  },
+  {
+    "id": "Q066",
+    "answer": 2,
+    "explanation": "A expressão intercalada “após a reunião” fica entre vírgulas; não se separa sujeito de verbo nem verbo de objeto sem intercalação.",
+    "options": [
+      "Os servidores entregaram, os relatórios.",
+      "Os servidores, entregaram os relatórios.",
+      "Os servidores, após a reunião, entregaram os relatórios.",
+      "Os, servidores entregaram os relatórios.",
+      "Os servidores após, a reunião entregaram os relatórios."
+    ],
+    "question": "Assinale a frase pontuada corretamente.",
+    "subject": "Português"
+  },
+  {
+    "id": "Q067",
+    "answer": 4,
+    "explanation": "O sujeito “dois anexos” está depois do verbo e concorda com ele no plural.",
+    "options": [
+      "o processo",
+      "o verbo está impessoal",
+      "inexistente",
+      "oculto (eles)",
+      "dois anexos"
+    ],
+    "question": "Em “Faltam dois anexos para completar o processo”, o sujeito do verbo “faltam” é:",
+    "subject": "Português"
+  },
+  {
+    "id": "Q068",
+    "answer": 4,
+    "explanation": "“Órgão” é paroxítona terminada em ditongo crescente, caso em que o acento é obrigatório.",
+    "options": [
+      "oxítona terminada em ditongo",
+      "paroxítona terminada em “ão”",
+      "monossílabo tônico",
+      "proparoxítona",
+      "paroxítona terminada em ditongo"
+    ],
+    "question": "A palavra “órgão” é acentuada porque é:",
+    "subject": "Português"
+  },
+  {
+    "id": "Q069",
+    "answer": 4,
+    "explanation": "A negação de uma afirmação universal é a existência de pelo menos uma exceção.",
+    "options": [
+      "Alguns pedidos foram atendidos.",
+      "Nenhum pedido deixou de ser atendido.",
+      "Todos os pedidos não foram atendidos.",
+      "Nenhum pedido foi atendido.",
+      "Pelo menos um pedido não foi atendido."
+    ],
+    "question": "A negação de “Todos os pedidos foram atendidos” é:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q070",
+    "answer": 1,
+    "explanation": "A condicional só é falsa com antecedente verdadeira e consequente falsa.",
+    "options": [
+      "P e Q são falsas",
+      "P é verdadeira e Q é falsa",
+      "P é falsa e Q é verdadeira",
+      "P e Q são verdadeiras",
+      "P é falsa, qualquer que seja Q"
+    ],
+    "question": "A implicação “Se P, então Q” é falsa somente quando:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q071",
+    "answer": 2,
+    "explanation": "Cada caixa tem 120 ÷ 4 = 30 pastas; 7 × 30 = 210 pastas.",
+    "options": [
+      "280 pastas",
+      "240 pastas",
+      "210 pastas",
+      "180 pastas",
+      "200 pastas"
+    ],
+    "question": "Se 4 caixas contêm 120 pastas, mantida a mesma quantidade por caixa, 7 caixas contêm:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q072",
+    "answer": 3,
+    "explanation": "20% de 250 é 50; 250 − 50 = 200.",
+    "options": [
+      "R$ 230,00",
+      "R$ 180,00",
+      "R$ 220,00",
+      "R$ 200,00",
+      "R$ 210,00"
+    ],
+    "question": "Um material custava R$ 250,00 e teve desconto de 20%. O valor final é:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q073",
+    "answer": 1,
+    "explanation": "Ordenados, o valor central é 6 (mediana) e o mais frequente também é 6 (moda).",
+    "options": [
+      "7 e 8",
+      "6 e 6",
+      "6 e 8",
+      "7 e 6",
+      "8 e 6"
+    ],
+    "question": "Os tempos de atendimento, em minutos, foram 4, 6, 6, 8 e 11. A mediana e a moda são, respectivamente:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q074",
+    "answer": 0,
+    "explanation": "Área = 8 × 5 = 40 m²; perímetro = 2 × (8 + 5) = 26 m.",
+    "options": [
+      "40 m² e 26 m",
+      "26 m² e 40 m",
+      "80 m² e 26 m",
+      "40 m² e 13 m",
+      "13 m² e 40 m"
+    ],
+    "question": "Uma sala retangular mede 8 m de comprimento por 5 m de largura. Sua área e seu perímetro são:",
+    "subject": "Raciocínio Lógico"
+  },
+  {
+    "id": "Q075",
+    "answer": 1,
+    "explanation": "O Amazonas possui 62 municípios, com capital em Manaus.",
+    "options": [
+      "68",
+      "62",
+      "58",
+      "75",
+      "52"
+    ],
+    "question": "O estado do Amazonas possui quantos municípios?",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q076",
+    "answer": 1,
+    "explanation": "Eirunepé fica no sudoeste amazonense, na bacia do rio Juruá, onde a circulação fluvial é essencial.",
+    "options": [
+      "na foz do rio Negro",
+      "no sudoeste do Amazonas, na região do rio Juruá",
+      "na região metropolitana de Manaus",
+      "no extremo norte, na fronteira com a Venezuela",
+      "no baixo Amazonas, perto de Parintins"
+    ],
+    "question": "Eirunepé está localizada:",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q077",
+    "answer": 4,
+    "explanation": "A Província do Amazonas foi criada em 1850 e instalada em 1852.",
+    "options": [
+      "1967 e 1968",
+      "1822 e 1824",
+      "1755 e 1757",
+      "1889 e 1891",
+      "1850 e 1852"
+    ],
+    "question": "A Província do Amazonas foi criada e instalada, respectivamente, em:",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q078",
+    "answer": 4,
+    "explanation": "A Zona Franca de Manaus é ligada ao polo industrial e aos incentivos econômicos da região.",
+    "options": [
+      "ao cultivo de café",
+      "às missões religiosas coloniais",
+      "à extração de petróleo",
+      "ao ciclo da borracha do século XIX",
+      "ao polo industrial e a incentivos econômicos"
+    ],
+    "question": "A Zona Franca de Manaus está associada principalmente:",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q079",
+    "answer": 0,
+    "explanation": "O festival de Parintins é associado aos bois Garantido e Caprichoso.",
+    "options": [
+      "Garantido e Caprichoso",
+      "Mineiro e Campineiro",
+      "Pavulagem e Malhadinho",
+      "Touro Negro e Boi Bumbá",
+      "Brilhante e Corre Campo"
+    ],
+    "question": "O Festival Folclórico de Parintins é conhecido pela disputa entre os bois:",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q080",
+    "answer": 1,
+    "explanation": "Na vazante, o nível dos rios baixa, o que modifica o acesso a comunidades ribeirinhas.",
+    "options": [
+      "pela salinização da água",
+      "pela redução do nível das águas",
+      "pela interrupção total da navegação em todo o estado",
+      "pela elevação máxima do nível das águas",
+      "pelo congelamento das margens"
+    ],
+    "question": "A vazante dos rios amazônicos caracteriza-se:",
+    "subject": "Geo-história do Amazonas"
+  },
+  {
+    "id": "Q081",
+    "answer": 1,
+    "explanation": "Estilos padronizam a formatação de títulos e parágrafos e facilitam a manutenção do documento.",
+    "options": [
+      "proteger o arquivo com senha",
+      "padronizar títulos e parágrafos",
+      "apagar o documento automaticamente",
+      "conectar o computador à internet",
+      "converter texto em imagem"
+    ],
+    "question": "Em um editor de textos como Word ou Writer, os estilos servem principalmente para:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q082",
+    "answer": 1,
+    "explanation": "Células são identificadas pela letra da coluna seguida do número da linha: C7.",
+    "options": [
+      "CC7",
+      "C7",
+      "C-7",
+      "Linha C, coluna 7",
+      "7C"
+    ],
+    "question": "Em uma planilha eletrônica, a célula localizada na coluna C e na linha 7 é identificada como:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q083",
+    "answer": 0,
+    "explanation": "Hardware é a parte física; software são os programas e instruções executados.",
+    "options": [
+      "hardware reúne componentes físicos e software reúne programas e instruções",
+      "ambos são apenas programas",
+      "software dispensa qualquer equipamento",
+      "hardware são os programas e software são as peças físicas",
+      "hardware só existe em computadores antigos"
+    ],
+    "question": "A diferença básica entre hardware e software é que:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q084",
+    "answer": 3,
+    "explanation": "Na nuvem, arquivos e recursos ficam disponíveis pela rede, diferentes do armazenamento apenas local.",
+    "options": [
+      "imprimir sem impressora",
+      "substituir o sistema operacional",
+      "guardar arquivos apenas no disco local",
+      "acessar arquivos por meio de uma rede, sem depender só do armazenamento local",
+      "eliminar a necessidade de senhas"
+    ],
+    "question": "Um serviço de armazenamento em nuvem permite:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q085",
+    "answer": 3,
+    "explanation": "Phishing é a tentativa de enganar o usuário para obter dados como senhas; não se deve clicar nem informar credenciais.",
+    "options": [
+      "backup",
+      "rede intranet",
+      "atualização de sistema",
+      "phishing",
+      "assinatura eletrônica"
+    ],
+    "question": "Uma mensagem que imita um banco e pede a senha por um link suspeito é exemplo de:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q086",
+    "answer": 2,
+    "explanation": "Além da senha, o MFA pede outro fator de confirmação, dificultando acessos indevidos.",
+    "options": [
+      "torna o computador mais rápido",
+      "dispensa o uso de senha",
+      "exige uma verificação adicional além da senha",
+      "apaga arquivos temporários",
+      "impede o uso de e-mail"
+    ],
+    "question": "A autenticação em dois fatores (MFA) aumenta a segurança porque:",
+    "subject": "Informática"
+  },
+  {
+    "id": "Q087",
+    "answer": 2,
+    "explanation": "É o conhecido LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "options": [
+      "impessoalidade, moralidade, discricionariedade, sigilo e eficiência",
+      "legalidade, hierarquia, sigilo, publicidade e rapidez",
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+      "legalidade, publicidade, economia, hierarquia e moralidade",
+      "moralidade, eficiência, sigilo, impessoalidade e hierarquia"
+    ],
+    "question": "Segundo o art. 37 da Constituição Federal, os princípios expressos da administração pública são:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q088",
+    "answer": 4,
+    "explanation": "O art. 41 prevê três anos de efetivo exercício e avaliação especial de desempenho como condição da estabilidade.",
+    "options": [
+      "dois anos de efetivo exercício",
+      "um ano de exercício, sem avaliação",
+      "cinco anos de efetivo exercício",
+      "a posse, automaticamente",
+      "três anos de efetivo exercício, com avaliação especial de desempenho"
+    ],
+    "question": "Pelo art. 41 da Constituição Federal, a estabilidade do servidor nomeado para cargo efetivo em virtude de concurso é adquirida após:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q089",
+    "answer": 2,
+    "explanation": "A Lei 1.762/1986 é o Estatuto dos servidores/funcionários civis do Amazonas.",
+    "options": [
+      "da proteção de dados pessoais",
+      "das diretrizes da educação nacional",
+      "do regime jurídico dos funcionários civis do Amazonas",
+      "do plano de cargos da SEDUC",
+      "do acesso à informação"
+    ],
+    "question": "A Lei Estadual nº 1.762/1986, do Amazonas, trata:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q090",
+    "answer": 3,
+    "explanation": "A Lei 3.951/2013 é o PCCR dos servidores da SEDUC/AM.",
+    "options": [
+      "a Lei de Acesso à Informação estadual",
+      "a Zona Franca de Manaus",
+      "o regime jurídico único federal",
+      "o plano de cargos, carreiras e remuneração dos servidores da SEDUC",
+      "o Estatuto dos servidores do Amazonas"
+    ],
+    "question": "A Lei Estadual nº 3.951/2013 institui:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q091",
+    "answer": 0,
+    "explanation": "A educação básica reúne educação infantil, ensino fundamental e ensino médio.",
+    "options": [
+      "educação infantil, ensino fundamental e ensino médio",
+      "ensino médio e educação superior",
+      "apenas ensino fundamental e médio",
+      "educação infantil e educação superior",
+      "apenas o ensino fundamental"
+    ],
+    "question": "Na LDB (Lei nº 9.394/1996), a educação básica compreende:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q092",
+    "answer": 4,
+    "explanation": "O art. 4º, I, da LDB prevê obrigatoriedade e gratuidade dos 4 aos 17 anos.",
+    "options": [
+      "7 a 18 anos",
+      "6 a 14 anos",
+      "15 a 29 anos",
+      "0 a 3 anos",
+      "4 a 17 anos"
+    ],
+    "question": "Conforme a LDB, a educação básica obrigatória e gratuita abrange a faixa etária de:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q093",
+    "answer": 4,
+    "explanation": "O ECA dispõe sobre a proteção integral de crianças e adolescentes, inclusive o direito à educação (art. 53).",
+    "options": [
+      "responsabilidade exclusiva da família",
+      "situação irregular",
+      "maioridade antecipada",
+      "tutela apenas judicial",
+      "proteção integral"
+    ],
+    "question": "O ECA (Lei nº 8.069/1990) fundamenta-se, quanto a crianças e adolescentes, na doutrina da:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q094",
+    "answer": 0,
+    "explanation": "A regra é o concurso público, ressalvadas as nomeações para cargos em comissão previstos em lei.",
+    "options": [
+      "aprovação prévia em concurso público",
+      "nomeação livre da autoridade",
+      "eleição direta",
+      "indicação política",
+      "tempo de serviço anterior"
+    ],
+    "question": "Pelo art. 37, II, da Constituição Federal, a investidura em cargo ou emprego público depende, em regra, de:",
+    "subject": "Legislação do Amazonas"
+  },
+  {
+    "id": "Q095",
+    "answer": 4,
+    "explanation": "Órgãos dos entes federativos integram a administração direta; a secretaria não tem personalidade jurídica própria.",
+    "options": [
+      "fundacional",
+      "privada",
+      "indireta",
+      "autárquica",
+      "direta"
+    ],
+    "question": "Uma secretaria estadual, como órgão integrado ao ente federativo, pertence à administração:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q096",
+    "answer": 0,
+    "explanation": "Desconcentração distribui competências dentro da mesma pessoa jurídica; descentralização atribui a atividade a outra pessoa jurídica.",
+    "options": [
+      "desconcentração",
+      "descentralização",
+      "privatização",
+      "terceirização",
+      "concessão"
+    ],
+    "question": "A criação de departamentos internos dentro de uma secretaria, distribuindo competências na mesma pessoa jurídica, é exemplo de:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q097",
+    "answer": 0,
+    "explanation": "Entidades da administração indireta — autarquias, fundações públicas, empresas públicas e sociedades de economia mista — têm personalidade jurídica própria.",
+    "options": [
+      "possui personalidade jurídica própria",
+      "é um órgão interno da secretaria",
+      "não possui personalidade jurídica",
+      "dispensa lei para sua criação",
+      "não se submete a controle"
+    ],
+    "question": "Uma autarquia criada por lei para executar determinada atividade integra a administração indireta porque:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q098",
+    "answer": 0,
+    "explanation": "A estrutura matricial combina dimensões como função e projeto, o que exige coordenação entre os responsáveis.",
+    "options": [
+      "dimensões como função e projeto, exigindo coordenação entre responsáveis",
+      "a eliminação de chefias",
+      "unidades agrupadas apenas por clientela",
+      "apenas critérios geográficos",
+      "somente a hierarquia tradicional"
+    ],
+    "question": "Em uma estrutura organizacional matricial, o trabalho combina:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q099",
+    "answer": 3,
+    "explanation": "Agrupar unidades por regiões é departamentalização geográfica; por públicos atendidos seria clientela.",
+    "options": [
+      "de produto",
+      "de processo",
+      "funcional",
+      "geográfico",
+      "de clientela"
+    ],
+    "question": "Uma secretaria organizada em unidades por regiões do estado adota departamentalização por critério:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q100",
+    "answer": 2,
+    "explanation": "O indicador mostra o alcance da meta; satisfação é outra dimensão, que precisa ser medida separadamente.",
+    "options": [
+      "a eficiência foi máxima",
+      "todos os usuários ficaram satisfeitos",
+      "a meta foi alcançada, mas isso, isolado, não comprova a satisfação de todos os usuários",
+      "não é preciso acompanhar indicadores",
+      "a meta deve ser abandonada"
+    ],
+    "question": "Se a meta era concluir 90% dos pedidos no prazo e a unidade atingiu 92%, pode-se afirmar que:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q101",
+    "answer": 3,
+    "explanation": "Eficiência examina meios e entregas; eficácia, o alcance dos objetivos; efetividade, os efeitos produzidos na realidade.",
+    "options": [
+      "eficácia mede custos e eficiência mede efeitos sociais",
+      "são sinônimos perfeitos",
+      "efetividade dispensa objetivos",
+      "eficiência relaciona recursos e entregas; eficácia, alcance dos objetivos; efetividade, efeitos na realidade",
+      "eficiência só se aplica ao setor privado"
+    ],
+    "question": "A diferença entre eficiência, eficácia e efetividade é que:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q102",
+    "answer": 3,
+    "explanation": "Na teoria das três idades, o arquivo permanente preserva definitivamente os documentos de valor probatório, informativo ou histórico.",
+    "options": [
+      "intermediário",
+      "corrente",
+      "setorial temporário",
+      "permanente",
+      "de eliminação imediata"
+    ],
+    "question": "Documentos de guarda definitiva, por seu valor probatório, informativo ou histórico, pertencem ao arquivo:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q103",
+    "answer": 4,
+    "explanation": "O código de classificação organiza os documentos conforme as funções e atividades da instituição; prazos e destinação são da tabela de temporalidade.",
+    "options": [
+      "controlar o estoque de materiais",
+      "definir prazos de guarda e eliminação",
+      "registrar a entrada de correspondências",
+      "avaliar o desempenho dos servidores",
+      "relacionar os documentos às funções e atividades institucionais"
+    ],
+    "question": "O código de classificação documental tem por função:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q104",
+    "answer": 3,
+    "explanation": "A destinação segue a tabela de temporalidade e os procedimentos e autorizações previstos.",
+    "options": [
+      "ocorre automaticamente após um ano",
+      "pode ser feita livremente por qualquer servidor",
+      "é proibida em qualquer hipótese",
+      "depende dos procedimentos e autorizações aplicáveis, conforme a tabela de temporalidade",
+      "dispensa registro"
+    ],
+    "question": "A eliminação de documentos públicos:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q105",
+    "answer": 2,
+    "explanation": "Conservação envolve os cuidados materiais com o acervo; preservação abrange ações mais amplas ao longo do tempo.",
+    "options": [
+      "avaliação",
+      "tramitação",
+      "conservação",
+      "classificação",
+      "protocolo"
+    ],
+    "question": "Proteger documentos contra luz direta, umidade excessiva e pragas, com manuseio adequado, é medida de:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q106",
+    "answer": 3,
+    "explanation": "Identificação, confirmação do entendimento e registro são rotinas básicas do atendimento telefônico.",
+    "options": [
+      "não se identificar para agilizar",
+      "encerrar a ligação diante de dúvida",
+      "prometer solução imediata em qualquer caso",
+      "identificar a unidade, confirmar o entendimento da solicitação e registrar os elementos necessários",
+      "transferir sem explicar o motivo"
+    ],
+    "question": "No atendimento telefônico ao cidadão, a conduta adequada inclui:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q107",
+    "answer": 2,
+    "explanation": "O atendimento correto orienta sobre o encaminhamento sem prometer o que não depende do atendente.",
+    "options": [
+      "decidir por conta própria",
+      "pedir que o cidadão volte outro dia sem registro",
+      "explicar os próximos passos e evitar prometer solução que depende de decisão alheia",
+      "recusar qualquer informação",
+      "prometer o resultado para acalmar o cidadão"
+    ],
+    "question": "Diante de uma demanda cuja solução depende de decisão de outra autoridade, o servidor deve:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q108",
+    "answer": 4,
+    "explanation": "Titular é a pessoa natural a quem os dados pessoais se referem; controlador é quem decide sobre o tratamento.",
+    "options": [
+      "o servidor que acessa o sistema",
+      "a autoridade nacional de proteção de dados",
+      "o órgão que guarda os dados",
+      "a empresa de tecnologia contratada",
+      "a pessoa natural a quem os dados pessoais se referem"
+    ],
+    "question": "Na LGPD (Lei nº 13.709/2018), o titular é:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q109",
+    "answer": 2,
+    "explanation": "A necessidade limita o tratamento ao mínimo necessário para a finalidade, ao lado de finalidade e adequação.",
+    "options": [
+      "sigilo absoluto",
+      "discricionariedade",
+      "necessidade",
+      "hierarquia",
+      "publicidade"
+    ],
+    "question": "Para confirmar a inscrição em uma atividade, coletar apenas os dados mínimos pertinentes à finalidade declarada atende ao princípio da LGPD chamado:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q110",
+    "answer": 3,
+    "explanation": "Transparência ativa é a divulgação espontânea; a passiva responde a pedidos de acesso.",
+    "options": [
+      "publicidade pessoal",
+      "sigilo de Estado",
+      "transparência passiva",
+      "transparência ativa",
+      "arquivamento permanente"
+    ],
+    "question": "Divulgar informações de interesse coletivo no site do órgão, independentemente de solicitação, caracteriza:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q111",
+    "answer": 1,
+    "explanation": "O art. 11 da LAI prevê resposta em até 20 dias, prorrogável por mais 10 com justificativa expressa e ciência ao requerente.",
+    "options": [
+      "5 dias, improrrogáveis",
+      "20 dias, prorrogáveis por mais 10 mediante justificativa expressa",
+      "10 dias, prorrogáveis por 5",
+      "60 dias, prorrogáveis por 30",
+      "30 dias, sem prorrogação"
+    ],
+    "question": "Pela Lei de Acesso à Informação (Lei nº 12.527/2011), quando não é possível conceder acesso imediato, o órgão deve responder em até:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q112",
+    "answer": 1,
+    "explanation": "Na 3ª edição, o padrão ofício unifica a apresentação dessas comunicações oficiais.",
+    "options": [
+      "dispensa a identificação do destinatário",
+      "organiza a apresentação das comunicações antes diferenciadas como aviso, ofício e memorando",
+      "elimina a necessidade de assunto",
+      "mantém aviso, ofício e memorando como modelos totalmente distintos",
+      "só se aplica a e-mails"
+    ],
+    "question": "No Manual de Redação da Presidência da República (3ª edição), o padrão ofício:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q113",
+    "answer": 3,
+    "explanation": "Clareza, concisão e objetividade: “Solicito o envio dos dados”, acrescentando prazo e finalidade quando necessários.",
+    "options": [
+      "“Seria possível, por gentileza, o envio dos dados, se não for incômodo?”",
+      "“Venho, mui respeitosamente, rogar o envio dos dados.”",
+      "“Solicito, por obséquio, a remessa dos referidos dados.”",
+      "“Solicito o envio dos dados.”",
+      "“Envia os dados aí.”"
+    ],
+    "question": "A reescrita mais adequada, segundo a redação oficial, de “Venho por meio deste solicitar a gentileza de enviar, se possível, os dados” é:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q114",
+    "answer": 0,
+    "explanation": "O assunto identifica de modo sucinto o tema, facilitando o registro e a localização do documento.",
+    "options": [
+      "indicar sucintamente o tema da comunicação",
+      "listar os anexos em detalhe",
+      "conter a assinatura do emissor",
+      "repetir todo o texto da comunicação",
+      "apresentar a justificativa completa do pedido"
+    ],
+    "question": "Em um ofício, o campo “assunto” deve:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q115",
+    "answer": 2,
+    "explanation": "Autuação inicia a organização formal; juntada incorpora documentos; tramitação encaminha entre unidades.",
+    "options": [
+      "arquivar definitivamente o processo",
+      "anular uma decisão anterior",
+      "incorporar documentos ao processo",
+      "encaminhar o processo a outra unidade",
+      "iniciar formalmente o processo"
+    ],
+    "question": "No processo administrativo eletrônico, a juntada consiste em:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q116",
+    "answer": 0,
+    "explanation": "A minuta é rascunho em elaboração; a decisão deve ser produzida pela autoridade competente e registrada conforme as normas.",
+    "options": [
+      "é um texto em elaboração, ainda não concluído nem decidido pela autoridade competente",
+      "é sempre sigilosa",
+      "dispensa revisão",
+      "já produz efeitos jurídicos plenos",
+      "só existe em papel"
+    ],
+    "question": "A diferença entre minuta e documento concluído é que a minuta:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q117",
+    "answer": 1,
+    "explanation": "Provimento preenche o cargo; posse formaliza a investidura; exercício é o desempenho das atribuições.",
+    "options": [
+      "nenhum dos dois se relaciona ao provimento",
+      "a posse formaliza a investidura e o exercício é o desempenho das atribuições do cargo",
+      "são o mesmo ato",
+      "o exercício ocorre antes da posse",
+      "a posse é o desempenho das atribuições"
+    ],
+    "question": "Posse e exercício, no serviço público, distinguem-se porque:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q118",
+    "answer": 3,
+    "explanation": "No estágio probatório avalia-se a aptidão e a capacidade do servidor para o desempenho do cargo.",
+    "options": [
+      "conceder estabilidade imediata",
+      "punir o servidor recém-nomeado",
+      "definir a remuneração inicial",
+      "avaliar a aptidão do servidor para o cargo, conforme as regras aplicáveis",
+      "substituir o concurso público"
+    ],
+    "question": "O estágio probatório tem por finalidade:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q119",
+    "answer": 2,
+    "explanation": "Critérios objetivos e divulgados favorecem impessoalidade e publicidade; acompanhar o tempo de espera permite avaliar a eficiência.",
+    "options": [
+      "moralidade apenas",
+      "sigilo e hierarquia",
+      "impessoalidade/publicidade e a avaliação da eficiência",
+      "promoção pessoal e discricionariedade",
+      "legalidade apenas"
+    ],
+    "question": "Ao divulgar critérios objetivos de atendimento e acompanhar o tempo de espera, uma secretaria favorece, respectivamente:",
+    "subject": "Conhecimentos Específicos"
+  },
+  {
+    "id": "Q120",
+    "answer": 1,
+    "explanation": "A inovação pública considera a finalidade pública, os limites legais e a prestação de contas.",
+    "options": [
+      "substituir a transparência por sigilo",
+      "identificar oportunidades de melhoria e mobilizar recursos dentro das competências legais, com prestação de contas",
+      "beneficiar agentes específicos",
+      "dispensar avaliação de resultados",
+      "ignorar as competências legais em nome da rapidez"
+    ],
+    "question": "A inovação e o empreendedorismo no setor público devem:",
+    "subject": "Conhecimentos Específicos"
   }
 ]

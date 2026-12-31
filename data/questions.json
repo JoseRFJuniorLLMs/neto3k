@@ -6102,5 +6102,1853 @@
     ],
     "answer": 1,
     "explanation": "Revogação é juízo de conveniência e oportunidade da própria Administração sobre ato válido."
+  },
+  {
+    "id": "Q437",
+    "subject": "Legislação do Amazonas",
+    "question": "A educação abrange os processos formativos que se desenvolvem:",
+    "options": [
+      "Na vida familiar, na convivência humana, no trabalho, nas instituições de ensino e pesquisa, nos movimentos sociais e manifestações culturais",
+      "Exclusivamente na escola pública",
+      "Apenas no ensino superior",
+      "Somente por meio de cursos técnicos",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LDB (Art. 1º): na vida familiar, na convivência humana, no trabalho, nas instituições de ensino e pesquisa, nos movimentos sociais e manifestações culturais."
+  },
+  {
+    "id": "Q438",
+    "subject": "Legislação do Amazonas",
+    "question": "Constitui princípio do ensino na LDB o respeito à liberdade e o apreço à:",
+    "options": [
+      "Uniformidade ideológica",
+      "Tolerância",
+      "Monopolização do saber",
+      "somente para servidores em estágio probatório",
+      "Censura"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LDB (Art. 3º, IV): tolerância."
+  },
+  {
+    "id": "Q439",
+    "subject": "Legislação do Amazonas",
+    "question": "É dever do Estado com a educação escolar pública a garantia de vaga na escola pública de educação infantil ou de ensino fundamental mais próxima de sua residência a toda criança a partir do dia em que completar:",
+    "options": [
+      "5 anos",
+      "exclusivamente por decisão do governador",
+      "4 anos",
+      "6 anos",
+      "7 anos"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LDB (Art. 4º, II): 4 anos."
+  },
+  {
+    "id": "Q440",
+    "subject": "Legislação do Amazonas",
+    "question": "O atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação é ofertado:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Apenas no ensino médio",
+      "Somente em instituições privadas",
+      "Transversalmente a todos os níveis, etapas e modalidades",
+      "Sem articulação com a rede regular"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LDB (Art. 4º, III): transversalmente a todos os níveis, etapas e modalidades."
+  },
+  {
+    "id": "Q441",
+    "subject": "Legislação do Amazonas",
+    "question": "A União, os Estados, o Distrito Federal e os Municípios organizarão, em regime de colaboração, os respectivos:",
+    "options": [
+      "Tribunais de contas",
+      "Regimes previdenciários militares",
+      "Códigos tributários",
+      "apenas mediante autorização do Conselho Escolar",
+      "Sistemas de ensino"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LDB (Art. 8º): sistemas de ensino."
+  },
+  {
+    "id": "Q442",
+    "subject": "Legislação do Amazonas",
+    "question": "Incumbe aos Estados elaborar e executar:",
+    "options": [
+      "Políticas e planos educacionais, em consonância com as diretrizes e planos nacionais de educação",
+      "Normas de direito penal",
+      "A moeda estadual",
+      "somente para servidores em estágio probatório",
+      "A BNCC sem consulta"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LDB (Art. 10): políticas e planos educacionais, em consonância com as diretrizes e planos nacionais de educação."
+  },
+  {
+    "id": "Q443",
+    "subject": "Legislação do Amazonas",
+    "question": "Os estabelecimentos de ensino devem informar pai e mãe, conviventes ou não, e responsáveis sobre:",
+    "options": [
+      "Dados sigilosos de terceiros",
+      "A frequência e o rendimento dos alunos, bem como sobre a execução da proposta pedagógica",
+      "exclusivamente por decisão do governador",
+      "O salário individual dos servidores",
+      "A senha do sistema administrativo"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LDB (Art. 12, VII): a frequência e o rendimento dos alunos, bem como sobre a execução da proposta pedagógica."
+  },
+  {
+    "id": "Q444",
+    "subject": "Legislação do Amazonas",
+    "question": "Os sistemas de ensino definirão as normas da gestão democrática do ensino público na educação básica, de acordo com suas peculiaridades e conforme:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Nomeação exclusiva por decreto",
+      "Participação dos profissionais da educação na elaboração do projeto pedagógico e das comunidades escolar e local em conselhos",
+      "Dispensa de conselho escolar",
+      "Voto restrito à diretoria"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LDB (Art. 14): participação dos profissionais da educação na elaboração do projeto pedagógico e das comunidades escolar e local em conselhos."
+  },
+  {
+    "id": "Q445",
+    "subject": "Legislação do Amazonas",
+    "question": "A educação básica poderá organizar-se em séries anuais, períodos semestrais, ciclos, alternância regular de períodos de estudos, grupos não-seriados, com base na idade, na competência e em outros critérios, ou por forma diversa de organização, sempre que o interesse do processo de aprendizagem assim o:",
+    "options": [
+      "Proibir",
+      "Impedir por decreto",
+      "Submeter ao STF",
+      "Recomendar",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LDB (Art. 23): recomendar."
+  },
+  {
+    "id": "Q446",
+    "subject": "Legislação do Amazonas",
+    "question": "A classificação em qualquer série ou etapa, exceto a primeira do ensino fundamental, pode ser feita por promoção, transferência ou:",
+    "options": [
+      "Autodeclaração sem prova",
+      "Ato do Conselho Tutelar",
+      "somente para servidores em estágio probatório",
+      "Sorteio público",
+      "Independentemente de escolarização anterior, mediante avaliação feita pela escola"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LDB (Art. 24, II): independentemente de escolarização anterior, mediante avaliação feita pela escola."
+  },
+  {
+    "id": "Q447",
+    "subject": "Legislação do Amazonas",
+    "question": "O ensino da arte, especialmente em suas expressões regionais, constitui componente curricular obrigatório da educação básica, de forma a promover o:",
+    "options": [
+      "Desenvolvimento cultural dos alunos",
+      "Ensino exclusivo de artes plásticas europeias",
+      "exclusivamente por decisão do governador",
+      "Substituição da língua portuguesa",
+      "Abandono da história local"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LDB (Art. 26, § 2º): desenvolvimento cultural dos alunos."
+  },
+  {
+    "id": "Q448",
+    "subject": "Legislação do Amazonas",
+    "question": "O ensino da História do Brasil levará em conta as contribuições das diferentes culturas e etnias para a formação do povo brasileiro, especialmente das matrizes:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Indígena, africana e europeia",
+      "Apenas europeia",
+      "Apenas asiática",
+      "Exclusivamente litorânea"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LDB (Art. 26, § 4º): indígena, africana e europeia."
+  },
+  {
+    "id": "Q449",
+    "subject": "Legislação do Amazonas",
+    "question": "O ensino médio, etapa final da educação básica, com duração mínima de três anos, tem entre suas finalidades:",
+    "options": [
+      "A extinção da língua portuguesa",
+      "A substituição do ensino superior",
+      "A consolidação e o aprofundamento dos conhecimentos adquiridos no ensino fundamental",
+      "A dispensa de trabalho/cidadania",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LDB (Art. 35): a consolidação e o aprofundamento dos conhecimentos adquiridos no ensino fundamental."
+  },
+  {
+    "id": "Q450",
+    "subject": "Legislação do Amazonas",
+    "question": "A educação profissional e tecnológica, no cumprimento dos objetivos da educação nacional, integra-se aos diferentes níveis e modalidades de educação e às dimensões do:",
+    "options": [
+      "Direito eleitoral",
+      "Turismo local",
+      "somente para servidores em estágio probatório",
+      "Trabalho, da ciência e da tecnologia",
+      "Comércio exterior apenas"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LDB (Art. 39): trabalho, da ciência e da tecnologia."
+  },
+  {
+    "id": "Q451",
+    "subject": "Legislação do Amazonas",
+    "question": "Nos casos expressos em lei, aplica-se excepcionalmente o ECA às pessoas entre:",
+    "options": [
+      "60 e 65 anos",
+      "exclusivamente por decisão do governador",
+      "21 e 25 anos",
+      "16 e 18 anos apenas",
+      "18 e 21 anos de idade"
+    ],
+    "answer": 4,
+    "explanation": "Conforme ECA (Art. 2º, parágrafo único): 18 e 21 anos de idade."
+  },
+  {
+    "id": "Q452",
+    "subject": "Legislação do Amazonas",
+    "question": "Nenhuma criança ou adolescente será objeto de qualquer forma de negligência, discriminação, exploração, violência, crueldade e opressão, sendo punido na forma da lei qualquer atentado, por ação ou omissão, aos seus:",
+    "options": [
+      "Direitos fundamentais",
+      "apenas nos municípios da capital",
+      "Deveres fiscais",
+      "Registros eleitorais",
+      "Títulos de propriedade"
+    ],
+    "answer": 0,
+    "explanation": "Conforme ECA (Art. 5º): direitos fundamentais."
+  },
+  {
+    "id": "Q453",
+    "subject": "Legislação do Amazonas",
+    "question": "A criança e o adolescente têm direito a proteção à vida e à saúde, mediante a efetivação de políticas sociais públicas que permitam o nascimento e o desenvolvimento sadio e harmonioso, em condições:",
+    "options": [
+      "Condicionadas à renda",
+      "Dignas de existência",
+      "Exclusivas da capital",
+      "Restritas a convênios privados",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 1,
+    "explanation": "Conforme ECA (Art. 7º): dignas de existência."
+  },
+  {
+    "id": "Q454",
+    "subject": "Legislação do Amazonas",
+    "question": "A criança e o adolescente têm direito à liberdade, ao respeito e à dignidade como pessoas humanas em processo de desenvolvimento e como sujeitos de:",
+    "options": [
+      "Tutela patrimonial exclusiva",
+      "Isenção familiar",
+      "Direitos civis, humanos e sociais",
+      "somente para servidores em estágio probatório",
+      "Obrigações penais de adulto"
+    ],
+    "answer": 2,
+    "explanation": "Conforme ECA (Art. 15): direitos civis, humanos e sociais."
+  },
+  {
+    "id": "Q455",
+    "subject": "Legislação do Amazonas",
+    "question": "O direito à liberdade compreende os seguintes aspectos, exceto:",
+    "options": [
+      "Crença e culto religioso",
+      "exclusivamente por decisão do governador",
+      "Ir, vir e estar nos logradouros públicos",
+      "Exercício de voto obrigatório aos 10 anos",
+      "Opinião e expressão"
+    ],
+    "answer": 3,
+    "explanation": "Conforme ECA (Art. 16): exercício de voto obrigatório aos 10 anos."
+  },
+  {
+    "id": "Q456",
+    "subject": "Legislação do Amazonas",
+    "question": "O direito ao respeito consiste na inviolabilidade da integridade física, psíquica e moral da criança e do adolescente, abrangendo a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Contas bancárias",
+      "Atos processuais sigilosos do MP",
+      "Títulos de eleitor",
+      "Objetos pessoais"
+    ],
+    "answer": 4,
+    "explanation": "Conforme ECA (Art. 17): objetos pessoais."
+  },
+  {
+    "id": "Q457",
+    "subject": "Legislação do Amazonas",
+    "question": "É direito da criança e do adolescente no âmbito escolar:",
+    "options": [
+      "Ser respeitado por seus educadores",
+      "Pagar matrícula na rede pública",
+      "Ser expulso sem processo",
+      "Não ter acesso a grêmio",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 0,
+    "explanation": "Conforme ECA (Art. 53, III): ser respeitado por seus educadores."
+  },
+  {
+    "id": "Q458",
+    "subject": "Legislação do Amazonas",
+    "question": "É dever do Estado assegurar atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de:",
+    "options": [
+      "Seguro-desemprego",
+      "Material didático-escolar, transporte, alimentação e assistência à saúde",
+      "Auxílio-reclusão",
+      "somente para servidores em estágio probatório",
+      "Financiamento imobiliário"
+    ],
+    "answer": 1,
+    "explanation": "Conforme ECA (Art. 54, VII): material didático-escolar, transporte, alimentação e assistência à saúde."
+  },
+  {
+    "id": "Q459",
+    "subject": "Legislação do Amazonas",
+    "question": "O poder público estimulará pesquisas, experiências e novas propostas relativas a calendário, seriação, currículo, metodologia, didática e avaliação, com vistas à inserção de crianças e de adolescentes:",
+    "options": [
+      "Em serviço militar",
+      "exclusivamente por decisão do governador",
+      "Excluídos do ensino fundamental obrigatório",
+      "Matriculados em universidades",
+      "Aposentados"
+    ],
+    "answer": 2,
+    "explanation": "Conforme ECA (Art. 57): excluídos do ensino fundamental obrigatório."
+  },
+  {
+    "id": "Q460",
+    "subject": "Legislação do Amazonas",
+    "question": "No processo educacional respeitar-se-ão os valores culturais, artísticos e históricos próprios do contexto da criança e do adolescente, garantindo-se a liberdade da criação e o acesso às:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Bases militares",
+      "Listas de jurados",
+      "Fontes de cultura",
+      "Senhas administrativas"
+    ],
+    "answer": 3,
+    "explanation": "Conforme ECA (Art. 58): fontes de cultura."
+  },
+  {
+    "id": "Q461",
+    "subject": "Legislação do Amazonas",
+    "question": "É dever de todos prevenir a ocorrência de ameaça ou violação dos direitos da:",
+    "options": [
+      "Apenas do idoso",
+      "Apenas do consumidor",
+      "Pessoa jurídica",
+      "apenas mediante autorização do Conselho Escolar",
+      "Criança e do adolescente"
+    ],
+    "answer": 4,
+    "explanation": "Conforme ECA (Art. 70): criança e do adolescente."
+  },
+  {
+    "id": "Q462",
+    "subject": "Legislação do Amazonas",
+    "question": "Em cada Município e em cada Região Administrativa do Distrito Federal haverá, no mínimo:",
+    "options": [
+      "1 Conselho Tutelar",
+      "Nenhum, se houver delegacia",
+      "1 tribunal de menores",
+      "somente para servidores em estágio probatório",
+      "10 Conselhos Tutelares"
+    ],
+    "answer": 0,
+    "explanation": "Conforme ECA (Art. 132): 1 Conselho Tutelar."
+  },
+  {
+    "id": "Q463",
+    "subject": "Legislação do Amazonas",
+    "question": "São atribuições do Conselho Tutelar, exceto:",
+    "options": [
+      "Representar ao Ministério Público",
+      "Julgar crimes dolosos contra a vida",
+      "exclusivamente por decisão do governador",
+      "Atender crianças e adolescentes",
+      "Requisitar certidões de nascimento"
+    ],
+    "answer": 1,
+    "explanation": "Conforme ECA (Art. 136): julgar crimes dolosos contra a vida."
+  },
+  {
+    "id": "Q464",
+    "subject": "Legislação do Amazonas",
+    "question": "A Lei nº 13.709/2018 dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Propriedade industrial apenas",
+      "Liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural",
+      "Sigilo fiscal do Estado",
+      "Soberania aduaneira"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LGPD (Art. 1º): liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural."
+  },
+  {
+    "id": "Q465",
+    "subject": "Legislação do Amazonas",
+    "question": "São fundamentos da disciplina da proteção de dados pessoais, exceto:",
+    "options": [
+      "Respeito à privacidade",
+      "Autodeterminação informativa",
+      "Inviolabilidade da intimidade",
+      "Censura prévia à imprensa",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LGPD (Art. 2º): censura prévia à imprensa."
+  },
+  {
+    "id": "Q466",
+    "subject": "Legislação do Amazonas",
+    "question": "A LGPD aplica-se a qualquer operação de tratamento realizada por pessoa natural ou por pessoa jurídica de direito público ou privado, independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados, desde que:",
+    "options": [
+      "Seja órgão militar",
+      "Envolva apenas servidores",
+      "somente para servidores em estágio probatório",
+      "Haja contrato em inglês",
+      "A operação seja realizada no território nacional ou tenha por objetivo a oferta/fornecimento de bens ou serviços no Brasil"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LGPD (Art. 3º): a operação seja realizada no território nacional ou tenha por objetivo a oferta/fornecimento de bens ou serviços no Brasil."
+  },
+  {
+    "id": "Q467",
+    "subject": "Legislação do Amazonas",
+    "question": "A LGPD não se aplica ao tratamento de dados pessoais realizado para fins exclusivamente:",
+    "options": [
+      "Jornalísticos, artísticos, acadêmicos, de segurança pública, defesa nacional ou segurança do Estado",
+      "De folha de pagamento",
+      "exclusivamente por decisão do governador",
+      "Escolares e administrativos da SEDUC",
+      "De matrícula estudantil"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LGPD (Art. 4º): jornalísticos, artísticos, acadêmicos, de segurança pública, defesa nacional ou segurança do Estado."
+  },
+  {
+    "id": "Q468",
+    "subject": "Legislação do Amazonas",
+    "question": "O princípio da adequação diz respeito à compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Contexto do tratamento",
+      "Número de servidores",
+      "Orçamento do ano anterior",
+      "Horário de expediente"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LGPD (Art. 6º, II): contexto do tratamento."
+  },
+  {
+    "id": "Q469",
+    "subject": "Legislação do Amazonas",
+    "question": "A garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais, é o princípio do:",
+    "options": [
+      "Bloqueio",
+      "Sigilo absoluto",
+      "Livre acesso",
+      "Portabilidade forçada",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LGPD (Art. 6º, V): livre acesso."
+  },
+  {
+    "id": "Q470",
+    "subject": "Legislação do Amazonas",
+    "question": "A garantia, aos titulares, de exatidão, clareza, relevância e atualização dos dados corresponde ao princípio da:",
+    "options": [
+      "Não discriminação",
+      "Prevenção",
+      "somente para servidores em estágio probatório",
+      "Qualidade dos dados",
+      "Minimização"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LGPD (Art. 6º, VI): qualidade dos dados."
+  },
+  {
+    "id": "Q471",
+    "subject": "Legislação do Amazonas",
+    "question": "A adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais é o princípio da:",
+    "options": [
+      "Livre acesso",
+      "exclusivamente por decisão do governador",
+      "Finalidade",
+      "Adequação",
+      "Prevenção"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LGPD (Art. 6º, VII): prevenção."
+  },
+  {
+    "id": "Q472",
+    "subject": "Legislação do Amazonas",
+    "question": "A demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar a observância das normas de proteção de dados pessoais é o princípio da:",
+    "options": [
+      "Responsabilização e prestação de contas",
+      "apenas nos municípios da capital",
+      "Ocultação",
+      "Precariedade",
+      "Inércia"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LGPD (Art. 6º, X): responsabilização e prestação de contas."
+  },
+  {
+    "id": "Q473",
+    "subject": "Legislação do Amazonas",
+    "question": "O tratamento de dados pessoais sensíveis sem fornecimento de consentimento do titular pode ocorrer, entre outras hipóteses, para:",
+    "options": [
+      "Envio de mala direta comercial",
+      "Cumprimento de obrigação legal ou regulatória pelo controlador",
+      "Exposição pública de prontuário",
+      "Venda a terceiros",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LGPD (Art. 11): cumprimento de obrigação legal ou regulatória pelo controlador."
+  },
+  {
+    "id": "Q474",
+    "subject": "Legislação do Amazonas",
+    "question": "O controlador deverá indicar encarregado pelo tratamento de dados pessoais, também conhecido como:",
+    "options": [
+      "Corregedor-geral",
+      "Tabelião",
+      "DPO (Data Protection Officer)",
+      "somente para servidores em estágio probatório",
+      "Ordenador de despesa"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LGPD (Art. 41): dPO (Data Protection Officer)."
+  },
+  {
+    "id": "Q475",
+    "subject": "Legislação do Amazonas",
+    "question": "Os agentes de tratamento devem adotar medidas de segurança, técnicas e administrativas aptas a proteger os dados pessoais de:",
+    "options": [
+      "Requisição judicial",
+      "exclusivamente por decisão do governador",
+      "Fiscalização da ANPD",
+      "Acessos não autorizados e de situações acidentais ou ilícitas",
+      "Auditoria do TCE"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LGPD (Art. 46): acessos não autorizados e de situações acidentais ou ilícitas."
+  },
+  {
+    "id": "Q476",
+    "subject": "Legislação do Amazonas",
+    "question": "Subordinam-se ao regime da Lei nº 12.527/2011 os órgãos públicos integrantes da administração direta dos Poderes Executivo, Legislativo, incluindo os Tribunais de Contas, e Judiciário e do:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Setor privado sem convênio",
+      "Clubes recreativos",
+      "Cartórios extrajudiciais sem função pública",
+      "Ministério Público"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LAI (Art. 1º): ministério Público."
+  },
+  {
+    "id": "Q477",
+    "subject": "Legislação do Amazonas",
+    "question": "É dever do Estado garantir o direito de acesso à informação, que será franqueado, mediante procedimentos objetivos e ágeis, de forma:",
+    "options": [
+      "Transparente, clara e em linguagem de fácil compreensão",
+      "Criptografada para o cidadão",
+      "Condicionada a justificativa ideológica",
+      "Restrita a dias ímpares",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LAI (Art. 5º): transparente, clara e em linguagem de fácil compreensão."
+  },
+  {
+    "id": "Q478",
+    "subject": "Legislação do Amazonas",
+    "question": "Cabe aos órgãos e entidades do poder público, observadas as normas e procedimentos específicos aplicáveis, assegurar a:",
+    "options": [
+      "Cobrança por consulta online",
+      "Gestão transparente da informação, propiciando amplo acesso e sua divulgação",
+      "Ocultação de atas",
+      "somente para servidores em estágio probatório",
+      "Destruição de arquivos antigos"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LAI (Art. 6º): gestão transparente da informação, propiciando amplo acesso e sua divulgação."
+  },
+  {
+    "id": "Q479",
+    "subject": "Legislação do Amazonas",
+    "question": "Quando não for autorizado o acesso por se tratar de informação total ou parcialmente sigilosa, o requerente deverá ser informado sobre a possibilidade de recurso, prazos e condições para sua interposição, devendo, ainda, ser indicada a:",
+    "options": [
+      "Data da próxima eleição",
+      "exclusivamente por decisão do governador",
+      "Autoridade que proferiu a decisão",
+      "Tabela de custas do STF",
+      "Endereço residencial do servidor"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LAI (Art. 11, § 1º): autoridade que proferiu a decisão."
+  },
+  {
+    "id": "Q480",
+    "subject": "Legislação do Amazonas",
+    "question": "Não serão atendidos pedidos de informação:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Feitos por meio eletrônico",
+      "Relativos a licitações",
+      "Desproporcionais ou desarrazoados, ou que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados",
+      "Apresentados por cidadão comum"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LAI (Art. 13): desproporcionais ou desarrazoados, ou que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados."
+  },
+  {
+    "id": "Q481",
+    "subject": "Legislação do Amazonas",
+    "question": "Negado o acesso a informação pelos órgãos ou entidades do Poder Executivo Federal, o requerente poderá recorrer à:",
+    "options": [
+      "Receita Federal",
+      "Junta Comercial",
+      "Defensoria Pública da União",
+      "apenas mediante autorização do Conselho Escolar",
+      "Controladoria-Geral da União (CGU)"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LAI (Art. 16): controladoria-Geral da União (CGU)."
+  },
+  {
+    "id": "Q482",
+    "subject": "Legislação do Amazonas",
+    "question": "O tratamento das informações pessoais deve ser feito de forma transparente e com respeito à intimidade, vida privada, honra e imagem das pessoas, bem como às:",
+    "options": [
+      "Liberdades e garantias individuais",
+      "Prerrogativas partidárias",
+      "Normas de trânsito",
+      "somente para servidores em estágio probatório",
+      "Metas de arrecadação"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LAI (Art. 31): liberdades e garantias individuais."
+  },
+  {
+    "id": "Q483",
+    "subject": "Legislação do Amazonas",
+    "question": "Constituem condutas ilícitas que ensejam responsabilidade do agente público ou militar:",
+    "options": [
+      "Orientar o cidadão",
+      "Recusar-se a fornecer informação requerida nos termos da LAI, retardar deliberadamente seu fornecimento ou fornecê-la intencionalmente de forma incorreta",
+      "exclusivamente por decisão do governador",
+      "Atender no prazo legal",
+      "Publicar dados abertos"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LAI (Art. 32): recusar-se a fornecer informação requerida nos termos da LAI, retardar deliberadamente seu fornecimento ou fornecê-la intencionalmente de forma incorreta."
+  },
+  {
+    "id": "Q484",
+    "subject": "Legislação do Amazonas",
+    "question": "Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Livre escolha do chefe de gabinete",
+      "Forma da lei",
+      "Ordem alfabética do RG",
+      "Decisão do Conselho Escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme CF/88 (Art. 37, I): forma da lei."
+  },
+  {
+    "id": "Q485",
+    "subject": "Legislação do Amazonas",
+    "question": "O direito de greve será exercido nos termos e nos limites definidos em:",
+    "options": [
+      "Portaria da secretaria",
+      "Edital de concurso",
+      "Regimento interno da escola",
+      "Lei específica",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 3,
+    "explanation": "Conforme CF/88 (Art. 37, VII): lei específica."
+  },
+  {
+    "id": "Q486",
+    "subject": "Legislação do Amazonas",
+    "question": "O subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são:",
+    "options": [
+      "Fixados por acordo verbal",
+      "Isentos de lei",
+      "somente para servidores em estágio probatório",
+      "Redutíveis por ato do secretário",
+      "Irredutíveis"
+    ],
+    "answer": 4,
+    "explanation": "Conforme CF/88 (Art. 37, XV): irredutíveis."
+  },
+  {
+    "id": "Q487",
+    "subject": "Legislação do Amazonas",
+    "question": "A não observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da:",
+    "options": [
+      "Lei",
+      "Opinião pública",
+      "exclusivamente por decisão do governador",
+      "Tradição local",
+      "Imprensa"
+    ],
+    "answer": 0,
+    "explanation": "Conforme CF/88 (Art. 37, § 2º): lei."
+  },
+  {
+    "id": "Q488",
+    "subject": "Legislação do Amazonas",
+    "question": "Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplica-se a regra de que, em se tratando de mandato eletivo federal, estadual ou distrital:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Ficará afastado de seu cargo, emprego ou função",
+      "Acumulará integralmente sem afastamento",
+      "Será exonerado de ofício",
+      "Perderá a estabilidade"
+    ],
+    "answer": 1,
+    "explanation": "Conforme CF/88 (Art. 38): ficará afastado de seu cargo, emprego ou função."
+  },
+  {
+    "id": "Q489",
+    "subject": "Legislação do Amazonas",
+    "question": "As universidades gozam de autonomia:",
+    "options": [
+      "Penal e processual",
+      "Tributária estadual",
+      "Didático-científica, administrativa e de gestão financeira e patrimonial",
+      "Militar",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme CF/88 (Art. 207): didático-científica, administrativa e de gestão financeira e patrimonial."
+  },
+  {
+    "id": "Q490",
+    "subject": "Legislação do Amazonas",
+    "question": "A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de:",
+    "options": [
+      "Extinguindo conselhos",
+      "Reduzir a alfabetização",
+      "somente para servidores em estágio probatório",
+      "Assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades",
+      "Privatizar a rede pública"
+    ],
+    "answer": 3,
+    "explanation": "Conforme CF/88 (Art. 214): assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades."
+  },
+  {
+    "id": "Q491",
+    "subject": "Legislação do Amazonas",
+    "question": "A licença para tratamento de saúde do servidor depende, em regra, de:",
+    "options": [
+      "Autorização do grêmio",
+      "exclusivamente por decisão do governador",
+      "Autodeclaração por WhatsApp",
+      "Atestado de vizinho",
+      "Inspeção ou perícia médica oficial"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Lei 1.762/1986 (AM): inspeção ou perícia médica oficial."
+  },
+  {
+    "id": "Q492",
+    "subject": "Legislação do Amazonas",
+    "question": "O dever de assiduidade e pontualidade impõe ao servidor:",
+    "options": [
+      "Comparecer ao serviço nos dias e horários fixados",
+      "apenas nos municípios da capital",
+      "Bater ponto apenas às sextas",
+      "Delegar o plantão ao estagiário",
+      "Ausentar-se sem aviso"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Lei 1.762/1986 (AM): comparecer ao serviço nos dias e horários fixados."
+  },
+  {
+    "id": "Q493",
+    "subject": "Legislação do Amazonas",
+    "question": "O dever de guardar sigilo sobre assunto da repartição aplica-se:",
+    "options": [
+      "Aos editais públicos",
+      "Aos fatos e documentos que não devam ser divulgados",
+      "Aos gabaritos oficiais",
+      "Ao portal da transparência",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Lei 1.762/1986 (AM): aos fatos e documentos que não devam ser divulgados."
+  },
+  {
+    "id": "Q494",
+    "subject": "Legislação do Amazonas",
+    "question": "São garantias fundamentais do servidor em processo administrativo disciplinar:",
+    "options": [
+      "Proibição de provas",
+      "Julgamento sem relator",
+      "Contraditório e ampla defesa",
+      "somente para servidores em estágio probatório",
+      "Sigilo absoluto do réu perante seu advogado"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Lei 1.762/1986 (AM): contraditório e ampla defesa."
+  },
+  {
+    "id": "Q495",
+    "subject": "Conhecimentos Específicos",
+    "question": "O princípio da organicidade reflete a relação entre os documentos e:",
+    "options": [
+      "A cor das pastas",
+      "exclusivamente por decisão do Conselho Escolar",
+      "A ordem alfabética do arquivo",
+      "As atividades da instituição que os produziu",
+      "O peso do papel"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Arquivologia: as atividades da instituição que os produziu."
+  },
+  {
+    "id": "Q496",
+    "subject": "Conhecimentos Específicos",
+    "question": "O recolhimento é a operação pela qual documentos passam do arquivo intermediário ou corrente para o:",
+    "options": [
+      "apenas para documentos sigilosos",
+      "Lixo reciclável",
+      "Setor de compras",
+      "Almoxarifado",
+      "Arquivo permanente"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Arquivologia: arquivo permanente."
+  },
+  {
+    "id": "Q497",
+    "subject": "Conhecimentos Específicos",
+    "question": "O edital de ciência de eliminação tem por finalidade:",
+    "options": [
+      "Dar publicidade à eliminação prevista em tabela de temporalidade, permitindo manifestação",
+      "Substituir o PAD",
+      "Criar novo cargo",
+      "Aprovar orçamento",
+      "apenas quando houver determinação verbal da chefia"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Arquivologia: dar publicidade à eliminação prevista em tabela de temporalidade, permitindo manifestação."
+  },
+  {
+    "id": "Q498",
+    "subject": "Conhecimentos Específicos",
+    "question": "A identificação do documento oficial deve conter, em regra:",
+    "options": [
+      "Apelido do redator",
+      "Tipo e número, data, assunto e destinatário",
+      "Número do CPF do aluno",
+      "somente no encerramento do ano letivo",
+      "Apenas assinatura"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Redação Oficial: tipo e número, data, assunto e destinatário."
+  },
+  {
+    "id": "Q499",
+    "subject": "Conhecimentos Específicos",
+    "question": "O pronome de tratamento adequado para dirigir-se a Reitores de universidades é:",
+    "options": [
+      "Vossa Alteza",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Vossa Magnificência",
+      "Vossa Excelência",
+      "Vossa Santidade"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Redação Oficial: vossa Magnificência."
+  },
+  {
+    "id": "Q500",
+    "subject": "Conhecimentos Específicos",
+    "question": "O atendimento inclusivo a pessoa com deficiência auditiva em secretaria escolar recomenda:",
+    "options": [
+      "apenas para documentos sigilosos",
+      "Falar aos gritos",
+      "Recusar atendimento presencial",
+      "Comunicação clara, apoio visual/escrito e, quando disponível, intérprete de Libras",
+      "Exigir acompanhante obrigatório sem lei"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Atendimento ao Público: comunicação clara, apoio visual/escrito e, quando disponível, intérprete de Libras."
+  },
+  {
+    "id": "Q501",
+    "subject": "Conhecimentos Específicos",
+    "question": "A ouvidoria pública tem papel de:",
+    "options": [
+      "Órgão julgador criminal",
+      "Setor de compras",
+      "Junta médica",
+      "apenas quando houver determinação verbal da chefia",
+      "Canal de participação, reclamação, denúncia, elogio e sugestão do cidadão"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Atendimento ao Público: canal de participação, reclamação, denúncia, elogio e sugestão do cidadão."
+  },
+  {
+    "id": "Q502",
+    "subject": "Conhecimentos Específicos",
+    "question": "A linguagem simples (plain language) no atendimento ao cidadão busca:",
+    "options": [
+      "Facilitar a compreensão de direitos, prazos e exigências",
+      "Tornar o texto mais longo",
+      "Ocultar requisitos legais",
+      "somente no encerramento do ano letivo",
+      "Substituir normas por gírias"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Atendimento ao Público: facilitar a compreensão de direitos, prazos e exigências."
+  },
+  {
+    "id": "Q503",
+    "subject": "Português",
+    "question": "A colocação pronominal \"Informaram-me que o processo foi deferido\" exemplifica:",
+    "options": [
+      "Pleonasmo",
+      "Ênclise",
+      "é facultativo em qualquer contexto",
+      "Próclise",
+      "Mesóclise"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Português: ênclise."
+  },
+  {
+    "id": "Q504",
+    "subject": "Português",
+    "question": "Em \"Não se admitirão rasuras no documento\", o verbo concorda com:",
+    "options": [
+      "depende do número de sílabas da palavra",
+      "O pronome \"se\"",
+      "Rasuras",
+      "O advérbio \"não\"",
+      "O documento"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Português: rasuras."
+  },
+  {
+    "id": "Q505",
+    "subject": "Português",
+    "question": "A vírgula em \"O diretor, atento ao edital, suspendeu a matrícula\" isola:",
+    "options": [
+      "Sujeito e verbo",
+      "Verbo e objeto direto",
+      "Artigo e substantivo",
+      "Adjunto adnominal/expressão explicativa",
+      "depende apenas da pontuação final da frase"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Português: adjunto adnominal/expressão explicativa."
+  },
+  {
+    "id": "Q506",
+    "subject": "Português",
+    "question": "A palavra \"autonomia\" forma-se por:",
+    "options": [
+      "Onomatopeia",
+      "Abreviação",
+      "ocorre somente em textos literários",
+      "Sigla",
+      "Derivação/composição de raiz grega"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Português: derivação/composição de raiz grega."
+  },
+  {
+    "id": "Q507",
+    "subject": "Português",
+    "question": "Em \"Ele viajou a Manaus\", não há crase porque:",
+    "options": [
+      "\"Manaus\" não admite artigo definido feminino nesse contexto sem especificação",
+      "É pronome relativo",
+      "é facultativo em qualquer contexto",
+      "É locução adverbial",
+      "É verbo"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Português: \"Manaus\" não admite artigo definido feminino nesse contexto sem especificação."
+  },
+  {
+    "id": "Q508",
+    "subject": "Português",
+    "question": "O termo \"deferimento\" significa:",
+    "options": [
+      "depende do número de sílabas da palavra",
+      "Aprovação, atendimento de pedido",
+      "Indeferimento",
+      "Arquivamento punitivo",
+      "Suspensão de prazo"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Português: aprovação, atendimento de pedido."
+  },
+  {
+    "id": "Q509",
+    "subject": "Português",
+    "question": "A coesão textual refere-se:",
+    "options": [
+      "Apenas ao número de páginas",
+      "À fonte tipográfica",
+      "Aos mecanismos linguísticos de ligação entre frases e parágrafos",
+      "Ao carimbo",
+      "depende apenas da pontuação final da frase"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Português: aos mecanismos linguísticos de ligação entre frases e parágrafos."
+  },
+  {
+    "id": "Q510",
+    "subject": "Informática",
+    "question": "No LibreOffice Calc / Excel, a função `PROCV` (ou `VLOOKUP`) serve para:",
+    "options": [
+      "Compactar ZIP",
+      "Instalar driver",
+      "formatar o disco rígido",
+      "Buscar um valor na primeira coluna de um intervalo e retornar dado da mesma linha",
+      "Formatar margem"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Informática: buscar um valor na primeira coluna de um intervalo e retornar dado da mesma linha."
+  },
+  {
+    "id": "Q511",
+    "subject": "Informática",
+    "question": "Um arquivo `.pdf` é amplamente utilizado em processos administrativos porque:",
+    "options": [
+      "É planilha dinâmica",
+      "trocar o monitor do computador",
+      "Executa macros de sistema operacional",
+      "Substitui banco de dados relacional",
+      "Preserva a formatação do documento em diferentes dispositivos"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Informática: preserva a formatação do documento em diferentes dispositivos."
+  },
+  {
+    "id": "Q512",
+    "subject": "Informática",
+    "question": "Malware é um termo genérico para:",
+    "options": [
+      "Softwares maliciosos (vírus, trojans, ransomware, spyware)",
+      "desconectar o cabo de rede",
+      "Peças de hardware",
+      "Sistemas operacionais livres",
+      "Fontes de alimentação"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Informática: softwares maliciosos (vírus, trojans, ransomware, spyware)."
+  },
+  {
+    "id": "Q513",
+    "subject": "Informática",
+    "question": "A navegação anônima (privativa) no navegador:",
+    "options": [
+      "Criptografa todo o tráfego como VPN",
+      "Não salva histórico/cookies localmente após fechar, mas não torna o usuário invisível na rede/provedor",
+      "Bloqueia qualquer malware",
+      "Impede captura de tela no servidor",
+      "desativar o antivírus do equipamento"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Informática: não salva histórico/cookies localmente após fechar, mas não torna o usuário invisível na rede/provedor."
+  },
+  {
+    "id": "Q514",
+    "subject": "Informática",
+    "question": "Em redes de computadores, o DNS tem a função de:",
+    "options": [
+      "Imprimir documentos",
+      "Formatar disco",
+      "Traduzir nomes de domínio em endereços IP",
+      "formatar o disco rígido",
+      "Gerenciar energia"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Informática: traduzir nomes de domínio em endereços IP."
+  },
+  {
+    "id": "Q515",
+    "subject": "Informática",
+    "question": "O controle de versão em repositórios (como Git) permite:",
+    "options": [
+      "Compilar hardware",
+      "trocar o monitor do computador",
+      "Apagar backups remotos automaticamente",
+      "Rastrear alterações, comparar históricos e reverter versões",
+      "Substituir firewall"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Informática: rastrear alterações, comparar históricos e reverter versões."
+  },
+  {
+    "id": "Q516",
+    "subject": "Geo-história do Amazonas",
+    "question": "O Amazonas integra a região:",
+    "options": [
+      "planalto central goiano",
+      "Nordeste",
+      "Centro-Oeste",
+      "Sudeste",
+      "Norte do Brasil"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Geografia/História AM: norte do Brasil."
+  },
+  {
+    "id": "Q517",
+    "subject": "Geo-história do Amazonas",
+    "question": "A bacia hidrográfica predominante no Estado do Amazonas é a:",
+    "options": [
+      "Amazônica",
+      "do São Francisco",
+      "do Paraná",
+      "do Uruguai",
+      "litoral atlântico brasileiro"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Geografia/História AM: amazônica."
+  },
+  {
+    "id": "Q518",
+    "subject": "Geo-história do Amazonas",
+    "question": "O clima predominante no Amazonas é:",
+    "options": [
+      "Subtropical",
+      "Equatorial",
+      "Temperado oceânico",
+      "região dos pampas gaúchos",
+      "Semiárido"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Geografia/História AM: equatorial."
+  },
+  {
+    "id": "Q519",
+    "subject": "Conhecimentos Específicos",
+    "question": "Alimentos ultraprocessados caracterizam-se por:",
+    "options": [
+      "Grãos secos inteiros",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Formulações industriais com aditivos e baixo teor de alimentos íntegros",
+      "Frutas frescas colhidas na horta",
+      "Água potável"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Guia Alimentar: formulações industriais com aditivos e baixo teor de alimentos íntegros."
+  },
+  {
+    "id": "Q520",
+    "subject": "Conhecimentos Específicos",
+    "question": "O desenvolvimento, o exercício e a partilha de habilidades culinárias favorecem:",
+    "options": [
+      "apenas para documentos sigilosos",
+      "Dependência de ultraprocessados",
+      "Desperdício",
+      "Autonomia alimentar e alimentação saudável",
+      "Perda cultural"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Guia Alimentar: autonomia alimentar e alimentação saudável."
+  },
+  {
+    "id": "Q521",
+    "subject": "Conhecimentos Específicos",
+    "question": "Planejar o uso do tempo para dar à alimentação o espaço que ela merece é uma recomendação de:",
+    "options": [
+      "Legislação penal",
+      "Contabilidade pública",
+      "Engenharia civil",
+      "apenas quando houver determinação verbal da chefia",
+      "Organização doméstica e cotidiana"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Guia Alimentar: organização doméstica e cotidiana."
+  },
+  {
+    "id": "Q522",
+    "subject": "Conhecimentos Específicos",
+    "question": "Ser crítico quanto a informações sobre alimentação veiculadas em propagandas comerciais é:",
+    "options": [
+      "Parte da educação alimentar e nutricional",
+      "Proibição legal",
+      "Irrelevante",
+      "somente no encerramento do ano letivo",
+      "Infração administrativa"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Guia Alimentar: parte da educação alimentar e nutricional."
+  },
+  {
+    "id": "Q523",
+    "subject": "Raciocínio Lógico",
+    "question": "Uma proposição composta por disjunção inclusiva (\"P ou Q\") é falsa quando:",
+    "options": [
+      "P e Q são ambas verdadeiras",
+      "P e Q são ambas falsas",
+      "depende do número de letras",
+      "P é verdadeira e Q é falsa",
+      "P é falsa e Q é verdadeira"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Raciocínio Lógico: p e Q são ambas falsas."
+  },
+  {
+    "id": "Q524",
+    "subject": "Raciocínio Lógico",
+    "question": "Uma proposição composta por conjunção (\"P e Q\") é verdadeira apenas quando:",
+    "options": [
+      "só vale para proposições simples",
+      "Pelo menos uma é falsa",
+      "P e Q são ambas verdadeiras",
+      "Ambas são falsas",
+      "Não há valor lógico"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Raciocínio Lógico: p e Q são ambas verdadeiras."
+  },
+  {
+    "id": "Q525",
+    "subject": "Raciocínio Lógico",
+    "question": "Em uma sequência aritmética de razão 3 começando em 2, o 4º termo é:",
+    "options": [
+      "8",
+      "14",
+      "9",
+      "11",
+      "não admite valor lógico"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Raciocínio Lógico: 11."
+  },
+  {
+    "id": "Q526",
+    "subject": "Legislação do Amazonas",
+    "question": "A organização político-administrativa do Estado do Amazonas compreende o Estado e os:",
+    "options": [
+      "Estados-membros",
+      "Distritos consulares",
+      "somente para servidores em estágio probatório",
+      "Territórios federais autônomos",
+      "Municípios"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Constituição AM: municípios."
+  },
+  {
+    "id": "Q527",
+    "subject": "Conhecimentos Específicos",
+    "question": "A autotutela administrativa permite à Administração:",
+    "options": [
+      "Anular seus próprios atos quando eivados de ilegalidade e revogá-los por conveniência/oportunidade",
+      "Alterar a Constituição",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Ignorar decisões judiciais",
+      "Criar impostos por portaria"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Administração Pública: anular seus próprios atos quando eivados de ilegalidade e revogá-los por conveniência/oportunidade."
+  },
+  {
+    "id": "Q528",
+    "subject": "Conhecimentos Específicos",
+    "question": "A convalidação de ato administrativo ocorre quando:",
+    "options": [
+      "apenas para documentos sigilosos",
+      "O vício é sanável e não acarreta lesão ao interesse público nem prejuízo a terceiros",
+      "Há usurpação de competência absoluta",
+      "O objeto é ilícito",
+      "Há crime doloso"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Administração Pública: o vício é sanável e não acarreta lesão ao interesse público nem prejuízo a terceiros."
+  },
+  {
+    "id": "Q529",
+    "subject": "Conhecimentos Específicos",
+    "question": "O controle interno na administração pública é exercido:",
+    "options": [
+      "Apenas pela imprensa",
+      "Exclusivamente pela ONU",
+      "Pelos próprios Poderes sobre seus atos e agentes",
+      "Por entidades privadas sem vínculo",
+      "apenas quando houver determinação verbal da chefia"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Administração Pública: pelos próprios Poderes sobre seus atos e agentes."
+  },
+  {
+    "id": "Q530",
+    "subject": "Conhecimentos Específicos",
+    "question": "A licitação destina-se a assegurar:",
+    "options": [
+      "Exclusividade a um fornecedor",
+      "Dispensa de publicidade",
+      "somente no encerramento do ano letivo",
+      "Seleção da proposta apta a gerar o resultado mais vantajoso e tratamento isonômico",
+      "Contratação direta sem lei"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Administração Pública: seleção da proposta apta a gerar o resultado mais vantajoso e tratamento isonômico."
+  },
+  {
+    "id": "Q531",
+    "subject": "Conhecimentos Específicos",
+    "question": "O ato discricionário difere do vinculado por:",
+    "options": [
+      "Não admitir controle",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Ser ilegal por definição",
+      "Dispensar competência",
+      "Conceder margem de liberdade dentro dos limites da lei"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Administração Pública: conceder margem de liberdade dentro dos limites da lei."
+  },
+  {
+    "id": "Q532",
+    "subject": "Conhecimentos Específicos",
+    "question": "A delegação de competência é, em regra:",
+    "options": [
+      "Temporária e revogável",
+      "apenas para documentos sigilosos",
+      "Definitiva e irrevogável",
+      "Proibida em qualquer órgão",
+      "Automática por idade"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Administração Pública: temporária e revogável."
+  },
+  {
+    "id": "Q533",
+    "subject": "Legislação do Amazonas",
+    "question": "Os sistemas de ensino assegurarão aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades:",
+    "options": [
+      "Exclusão da matrícula",
+      "Currículos, métodos, técnicas, recursos educativos e organização específicos",
+      "Avaliação única sem adaptação",
+      "Ausência de professores especializados",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LDB (Art. 59): currículos, métodos, técnicas, recursos educativos e organização específicos."
+  },
+  {
+    "id": "Q534",
+    "subject": "Legislação do Amazonas",
+    "question": "Os Municípios, com apoio dos Estados e da União, estimularão e facilitarão a destinação de recursos e espaços para programações culturais, esportivas e de lazer voltadas para a:",
+    "options": [
+      "Empresas estatais",
+      "Câmaras municipais",
+      "Infância e a juventude",
+      "somente para servidores em estágio probatório",
+      "População carcerária"
+    ],
+    "answer": 2,
+    "explanation": "Conforme ECA (Art. 59): infância e a juventude."
+  },
+  {
+    "id": "Q535",
+    "subject": "Legislação do Amazonas",
+    "question": "Os dados pessoais serão eliminados após o término de seu tratamento, no âmbito e nos limites técnicos das atividades, autorizada a conservação para:",
+    "options": [
+      "Venda em leilão",
+      "exclusivamente por decisão do governador",
+      "Uso comercial irrestrito",
+      "Cumprimento de obrigação legal ou regulatória pelo controlador",
+      "Divulgação pública"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LGPD (Art. 16): cumprimento de obrigação legal ou regulatória pelo controlador."
+  },
+  {
+    "id": "Q536",
+    "subject": "Legislação do Amazonas",
+    "question": "Não poderá ser negado acesso a informações necessárias à tutela judicial ou administrativa de:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Segredos industriais",
+      "Operações policiais em curso",
+      "Dados bancários sigilosos",
+      "Direitos fundamentais"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LAI (Art. 21): direitos fundamentais."
+  },
+  {
+    "id": "Q537",
+    "subject": "Legislação do Amazonas",
+    "question": "O teto remuneratório no âmbito dos Estados aplica-se, no Poder Executivo estadual, ao subsídio mensal, em espécie, do:",
+    "options": [
+      "Governador",
+      "Prefeito municipal",
+      "Vereador",
+      "Presidente da República",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 0,
+    "explanation": "Conforme CF/88 (Art. 37, XI): governador."
+  },
+  {
+    "id": "Q538",
+    "subject": "Legislação do Amazonas",
+    "question": "O processo administrativo disciplinar pode resultar em arquivamento, absolvição ou aplicação de:",
+    "options": [
+      "Multa eleitoral",
+      "Penalidade estatutária",
+      "Cassação de CNH",
+      "somente para servidores em estágio probatório",
+      "Pena privativa de liberdade"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Lei 1.762/1986 (AM): penalidade estatutária."
+  },
+  {
+    "id": "Q539",
+    "subject": "Português",
+    "question": "A regência do verbo \"obedecer\" na norma culta é:",
+    "options": [
+      "Impessoal",
+      "é facultativo em qualquer contexto",
+      "Transitivo indireto com preposição \"a\"",
+      "Transitivo direto sem preposição",
+      "Intransitivo"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Português: transitivo indireto com preposição \"a\"."
+  },
+  {
+    "id": "Q540",
+    "subject": "Informática",
+    "question": "O firewall atua principalmente:",
+    "options": [
+      "desconectar o cabo de rede",
+      "Resfriando o processador",
+      "Gerando PDF",
+      "Filtrando o tráfego de rede conforme regras de segurança",
+      "Trocando o teclado"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Informática: filtrando o tráfego de rede conforme regras de segurança."
+  },
+  {
+    "id": "Q541",
+    "subject": "Conhecimentos Específicos",
+    "question": "A água potável deve ser ofertada e incentivada como:",
+    "options": [
+      "Substituta de alimentos sólidos",
+      "Opção secundária atrás de refrigerantes",
+      "Restrita a emergências",
+      "apenas quando houver determinação verbal da chefia",
+      "Bebida principal ao longo do dia"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Guia Alimentar: bebida principal ao longo do dia."
+  },
+  {
+    "id": "Q542",
+    "subject": "Legislação do Amazonas",
+    "question": "Consideram-se profissionais da educação escolar básica os que nela estão em efetivo exercício e tendo sido formados em cursos reconhecidos, incluindo:",
+    "options": [
+      "Professores e especialistas em educação (administração, planejamento, inspeção, supervisão e orientação)",
+      "Apenas seguranças",
+      "Apenas contadores externos",
+      "somente para servidores em estágio probatório",
+      "Apenas motoristas"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LDB (Art. 61): professores e especialistas em educação (administração, planejamento, inspeção, supervisão e orientação)."
+  },
+  {
+    "id": "Q543",
+    "subject": "Legislação do Amazonas",
+    "question": "A formação de docentes para atuar na educação básica far-se-á em nível superior, em curso de:",
+    "options": [
+      "Doutorado obrigatório",
+      "Licenciatura plena",
+      "exclusivamente por decisão do governador",
+      "Ensino fundamental",
+      "Curso livre de 40h"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LDB (Art. 62): licenciatura plena."
+  },
+  {
+    "id": "Q544",
+    "subject": "Legislação do Amazonas",
+    "question": "O Poder Público incentivará o desenvolvimento e a veiculação de programas de ensino a distância, em todos os níveis e modalidades de ensino, e de:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Evasão escolar",
+      "Educação continuada",
+      "Censura",
+      "Isenção de matrícula"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LDB (Art. 80): educação continuada."
+  },
+  {
+    "id": "Q545",
+    "subject": "Legislação do Amazonas",
+    "question": "A criança e o adolescente têm direito a informação, cultura, lazer, esportes, diversões, espetáculos e produtos e serviços que respeitem sua condição peculiar de:",
+    "options": [
+      "Contribuinte",
+      "Eleitor",
+      "Empregador",
+      "Pessoa em desenvolvimento",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 3,
+    "explanation": "Conforme ECA (Art. 71): pessoa em desenvolvimento."
+  },
+  {
+    "id": "Q546",
+    "subject": "Legislação do Amazonas",
+    "question": "O titular tem direito ao acesso facilitado às informações sobre o tratamento de seus dados, que deverão ser disponibilizadas de forma:",
+    "options": [
+      "Criptografada sem chave",
+      "Apenas mediante ordem judicial",
+      "somente para servidores em estágio probatório",
+      "Oculta em rodapé",
+      "Clara, adequada e ostensiva"
+    ],
+    "answer": 4,
+    "explanation": "Conforme LGPD (Art. 9º): clara, adequada e ostensiva."
+  },
+  {
+    "id": "Q547",
+    "subject": "Legislação do Amazonas",
+    "question": "Toda pessoa natural tem assegurada a titularidade de seus dados pessoais e garantidos os direitos fundamentais de:",
+    "options": [
+      "Liberdade, de intimidade e de privacidade",
+      "Isenção fiscal",
+      "exclusivamente por decisão do governador",
+      "Monopólio de dados públicos",
+      "Imunidade penal"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LGPD (Art. 17): liberdade, de intimidade e de privacidade."
+  },
+  {
+    "id": "Q548",
+    "subject": "Legislação do Amazonas",
+    "question": "O acesso a informações públicas será assegurado mediante:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Criação de serviço de informações ao cidadão (SIC) e realização de audiências/consultas públicas",
+      "Cobrança de taxa por palavra",
+      "Exigência de certidão negativa",
+      "Limitação a 1 pedido por ano"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LAI (Art. 9º): criação de serviço de informações ao cidadão (SIC) e realização de audiências/consultas públicas."
+  },
+  {
+    "id": "Q549",
+    "subject": "Legislação do Amazonas",
+    "question": "É direito do requerente obter o inteiro teor de decisão de:",
+    "options": [
+      "Nomeação de ministro",
+      "Alteração de salário mínimo",
+      "Negativa de acesso",
+      "Criação de feriado",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme LAI (Art. 14): negativa de acesso."
+  },
+  {
+    "id": "Q550",
+    "subject": "Legislação do Amazonas",
+    "question": "A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbito de sua competência, regime jurídico e planos de carreira para os servidores da:",
+    "options": [
+      "ONGs internacionais",
+      "Igrejas",
+      "somente para servidores em estágio probatório",
+      "Administração pública direta, das autarquias e das fundações públicas",
+      "Empresas privadas"
+    ],
+    "answer": 3,
+    "explanation": "Conforme CF/88 (Art. 39): administração pública direta, das autarquias e das fundações públicas."
+  },
+  {
+    "id": "Q551",
+    "subject": "Legislação do Amazonas",
+    "question": "A licença-maternidade e a licença-paternidade integram o rol de:",
+    "options": [
+      "Crimes funcionais",
+      "exclusivamente por decisão do governador",
+      "Penalidades disciplinares",
+      "Formas de vacância",
+      "Direitos e concessões funcionais"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Lei 1.762/1986 (AM): direitos e concessões funcionais."
+  },
+  {
+    "id": "Q552",
+    "subject": "Conhecimentos Específicos",
+    "question": "A sigla \"SEI\" em muitos órgãos públicos refere-se a:",
+    "options": [
+      "Sistema Eletrônico de Informações",
+      "apenas para documentos sigilosos",
+      "Serviço Estadual de Imprensa",
+      "Sindicato Escolar Interno",
+      "Sistema de Ensino Infantil"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Redação Oficial: sistema Eletrônico de Informações."
+  },
+  {
+    "id": "Q553",
+    "subject": "Português",
+    "question": "A expressão \"a fim de\" (separada) indica:",
+    "options": [
+      "Semelhança",
+      "Finalidade",
+      "Oposição",
+      "Tempo passado",
+      "depende apenas da pontuação final da frase"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Português: finalidade."
+  },
+  {
+    "id": "Q554",
+    "subject": "Informática",
+    "question": "O software livre caracteriza-se por conceder liberdades de:",
+    "options": [
+      "Cobrar assinatura obrigatória",
+      "Ocultar código-fonte",
+      "Executar, estudar, modificar e redistribuir o programa",
+      "formatar o disco rígido",
+      "Proibir cópia"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Informática: executar, estudar, modificar e redistribuir o programa."
+  },
+  {
+    "id": "Q555",
+    "subject": "Conhecimentos Específicos",
+    "question": "A alimentação adequada e saudável é um direito humano básico que envolve:",
+    "options": [
+      "Ausência de água",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Restrição calórica severa",
+      "Garantia ao acesso permanente e regular a alimentos de qualidade",
+      "Consumo exclusivo de enlatados"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Guia Alimentar: garantia ao acesso permanente e regular a alimentos de qualidade."
+  },
+  {
+    "id": "Q556",
+    "subject": "Raciocínio Lógico",
+    "question": "Em lógica, uma tautologia é uma proposição composta que é:",
+    "options": [
+      "só vale para proposições simples",
+      "Sempre falsa",
+      "Indeterminada",
+      "Uma falácia aritmética",
+      "Sempre verdadeira, independentemente dos valores lógicos de suas componentes"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Raciocínio Lógico: sempre verdadeira, independentemente dos valores lógicos de suas componentes."
+  },
+  {
+    "id": "Q557",
+    "subject": "Legislação do Amazonas",
+    "question": "A fiscalização contábil, financeira e orçamentária do Estado é exercida com o auxílio do:",
+    "options": [
+      "Tribunal de Contas do Estado do Amazonas (TCE-AM)",
+      "Ministério da Educação",
+      "Banco Central",
+      "Senado Federal",
+      "apenas mediante autorização do Conselho Escolar"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Constituição AM: tribunal de Contas do Estado do Amazonas (TCE-AM)."
+  },
+  {
+    "id": "Q558",
+    "subject": "Legislação do Amazonas",
+    "question": "O enquadramento funcional pressupõe, em regra:",
+    "options": [
+      "Dispensa de registro",
+      "Requisitos legais, avaliação e observância ao plano de cargos",
+      "Violação ao teto",
+      "somente para servidores em estágio probatório",
+      "Decisão verbal"
+    ],
+    "answer": 1,
+    "explanation": "Conforme PCCR SEDUC-AM: requisitos legais, avaliação e observância ao plano de cargos."
+  },
+  {
+    "id": "Q559",
+    "subject": "Conhecimentos Específicos",
+    "question": "A prescrição administrativa impede, em regra:",
+    "options": [
+      "O pagamento de salários",
+      "exclusivamente por decisão do Conselho Escolar",
+      "A punição tardia após o decurso do prazo legal",
+      "A publicação de leis",
+      "A matrícula escolar"
+    ],
+    "answer": 2,
+    "explanation": "Conforme Administração Pública: a punição tardia após o decurso do prazo legal."
+  },
+  {
+    "id": "Q560",
+    "subject": "Legislação do Amazonas",
+    "question": "Os conteúdos curriculares da educação básica observarão, além das diretrizes gerais, a difusão de valores fundamentais ao interesse social, aos direitos e deveres dos cidadãos, de respeito ao bem comum e à:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Desigualdade regional",
+      "Censura",
+      "Ordem democrática",
+      "Exclusão"
+    ],
+    "answer": 3,
+    "explanation": "Conforme LDB (Art. 27): ordem democrática."
+  },
+  {
+    "id": "Q561",
+    "subject": "Legislação do Amazonas",
+    "question": "É direito dos pais ou responsáveis ter ciência do processo pedagógico, bem como participar da definição das propostas educacionais, sendo assegurado aos adolescentes o direito de:",
+    "options": [
+      "Cobrança de multa escolar",
+      "Nomeação de diretor",
+      "Alteração de lei federal",
+      "apenas mediante autorização do Conselho Escolar",
+      "Organização e participação em entidades estudantis"
+    ],
+    "answer": 4,
+    "explanation": "Conforme ECA (Art. 53, parágrafo único): organização e participação em entidades estudantis."
+  },
+  {
+    "id": "Q562",
+    "subject": "Legislação do Amazonas",
+    "question": "O controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no:",
+    "options": [
+      "Legítimo interesse",
+      "Boato",
+      "Descumprimento legal",
+      "somente para servidores em estágio probatório",
+      "Acaso"
+    ],
+    "answer": 0,
+    "explanation": "Conforme LGPD (Art. 37): legítimo interesse."
+  },
+  {
+    "id": "Q563",
+    "subject": "Legislação do Amazonas",
+    "question": "São consideradas imprescindíveis à segurança da sociedade ou do Estado e, portanto, passíveis de classificação as informações cuja divulgação ou acesso irrestrito possam:",
+    "options": [
+      "Informar horários de atendimento",
+      "Pôr em risco a defesa e a soberania nacionais ou a integridade do território",
+      "exclusivamente por decisão do governador",
+      "Esclarecer gastos públicos ordinários",
+      "Divulgar editais de concurso"
+    ],
+    "answer": 1,
+    "explanation": "Conforme LAI (Art. 23): pôr em risco a defesa e a soberania nacionais ou a integridade do território."
+  },
+  {
+    "id": "Q564",
+    "subject": "Legislação do Amazonas",
+    "question": "O dever do Estado com a educação será efetivado mediante garantia de acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a:",
+    "options": [
+      "apenas nos municípios da capital",
+      "Renda familiar",
+      "Capacidade de cada um",
+      "Filiação partidária",
+      "Naturalidade"
+    ],
+    "answer": 2,
+    "explanation": "Conforme CF/88 (Art. 208, V): capacidade de cada um."
+  },
+  {
+    "id": "Q565",
+    "subject": "Conhecimentos Específicos",
+    "question": "A microfilmagem ou digitalização de documentos públicos deve observar requisitos legais e técnicos para garantir:",
+    "options": [
+      "Destruição sem registro",
+      "Perda de metadados",
+      "Acesso irrestrito a dados sigilosos",
+      "Valor probatório e preservação",
+      "apenas quando houver determinação verbal da chefia"
+    ],
+    "answer": 3,
+    "explanation": "Conforme Arquivologia: valor probatório e preservação."
+  },
+  {
+    "id": "Q566",
+    "subject": "Conhecimentos Específicos",
+    "question": "A data em comunicações oficiais deve indicar:",
+    "options": [
+      "Código postal sem cidade",
+      "Hora do almoço",
+      "somente no encerramento do ano letivo",
+      "Apenas o dia da semana",
+      "Localidade e data por extenso (ex.: Eirunepé, 31 de dezembro de 2026)"
+    ],
+    "answer": 4,
+    "explanation": "Conforme Redação Oficial: localidade e data por extenso (ex.: Eirunepé, 31 de dezembro de 2026)."
+  },
+  {
+    "id": "Q567",
+    "subject": "Conhecimentos Específicos",
+    "question": "A resolução de conflitos no atendimento escolar/administrativo beneficia-se de:",
+    "options": [
+      "Empatia, clareza normativa e registro objetivo",
+      "Encerramento abrupto",
+      "exclusivamente por decisão do Conselho Escolar",
+      "Discussão pessoal",
+      "Ameaça"
+    ],
+    "answer": 0,
+    "explanation": "Conforme Atendimento ao Público: empatia, clareza normativa e registro objetivo."
+  },
+  {
+    "id": "Q568",
+    "subject": "Português",
+    "question": "A palavra \"exceção\" é sinônimo contextual de:",
+    "options": [
+      "depende do número de sílabas da palavra",
+      "Exclusão da regra, ressalva",
+      "Confirmação absoluta",
+      "Duplicação",
+      "Repetição"
+    ],
+    "answer": 1,
+    "explanation": "Conforme Português: exclusão da regra, ressalva."
   }
 ]

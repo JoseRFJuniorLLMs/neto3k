@@ -3,9 +3,9 @@
 Aplicação web mobile-first para preparação ao cargo de Assistente Técnico da SEDUC-AM, com referência à distribuição informada do Edital 01/2026.
 
 ## Recursos
-- Banco externo em `data/questions.json`, com 436 questões autorais e comentários.
+- Banco externo em `data/questions.json`, com 568 questões autorais e comentários.
 - Simulado com 40 questões: Português 8, Raciocínio Lógico 4, Geo-história do Amazonas 3, Informática 3, Legislação do Amazonas 2 e Conhecimentos Específicos 20.
-- Treino completo com 436 questões e feedback imediato.
+- Treino completo com 568 questões e feedback imediato.
 - Prova cronometrada em 3h30, navegação entre questões, resultado por disciplina.
 - Pomodoro 25/5 e histórico local no navegador.
 - Layout responsivo e instalação como PWA básica.

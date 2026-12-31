@@ -1,0 +1,18 @@
+[
+  {
+    "arquivo": "02_LEGISLACAO/Constituicao_AM_CMM.pdf",
+    "url": "https://www.cmm.am.gov.br/wp-content/uploads/2025/12/Constituicao-do-Estado-do-Amazonas.pdf",
+    "status": "baixado"
+  },
+  {
+    "arquivo": "02_LEGISLACAO/Constituicao_AM_SEMA.pdf",
+    "url": "https://www.sema.am.gov.br/wp-content/uploads/2025/04/1.-Constituicao-do-Estado-do-Amazonas.pdf",
+    "status": "baixado"
+  },
+  {
+    "arquivo": "03_REFERENCIAS/Manual_Redacao_3_edicao.pdf",
+    "url": "https://portal.pbdoc.pb.gov.br/portal_pbdoc/legislacao/manuais/manual-de-redacao-da-presidencia-da-prepublica-3aed-2019.pdf",
+    "status": "falhou",
+    "erro": "HTTP Error 500: Internal Server Error"
+  }
+]

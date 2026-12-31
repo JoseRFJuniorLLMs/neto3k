@@ -1,0 +1,93 @@
+[
+  {
+    "nome": "Edital_01",
+    "url": "https://www.seduc.am.gov.br/images/2026/Concurso2026/EDITAL%2001%20CAP%20E%20INTERIOR%2028-12-26.pdf",
+    "arquivo": "01_EDITAL\\Edital_01.pdf",
+    "status": "baixado",
+    "bytes": 252608
+  },
+  {
+    "nome": "Anexos_Edital_01",
+    "url": "https://www.seduc.am.gov.br/images/2026/Concurso2026/EDITAL%2001%20ANEXOS%20COMPLETO%20PROFESSOR%20E%20APOIO%20ESPECIFICO%20A%20EDUCACAO.pdf",
+    "arquivo": "01_EDITAL\\Anexos_Edital_01.pdf",
+    "status": "baixado",
+    "bytes": 2958621
+  },
+  {
+    "nome": "Estatuto_AM_1762_1986_original",
+    "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/1986/6213/6213_texto_integral.pdf",
+    "arquivo": "02_LEGISLACAO\\Estatuto_AM_1762_1986_original.pdf",
+    "status": "falhou",
+    "erro": "<urlopen error [WinError 10060] Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu>"
+  },
+  {
+    "nome": "PCCR_SEDUC_3951_2013_original",
+    "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2013/8406/8406_texto_integral.pdf",
+    "arquivo": "02_LEGISLACAO\\PCCR_SEDUC_3951_2013_original.pdf",
+    "status": "falhou",
+    "erro": "<urlopen error [WinError 10060] Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu>"
+  },
+  {
+    "nome": "Constituicao_AM_ate_EC_137",
+    "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10048/constituicao_atualizada_-_compilada_ate_a_ec_137.pdf",
+    "arquivo": "02_LEGISLACAO\\Constituicao_AM_ate_EC_137.pdf",
+    "status": "falhou",
+    "erro": "<urlopen error [WinError 10060] Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu>"
+  },
+  {
+    "nome": "Constituicao_Federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "arquivo": "02_LEGISLACAO\\Constituicao_Federal.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "LDB_9394",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
+    "arquivo": "02_LEGISLACAO\\LDB_9394.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "ECA_8069",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+    "arquivo": "02_LEGISLACAO\\ECA_8069.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "LGPD_13709",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "arquivo": "02_LEGISLACAO\\LGPD_13709.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "LAI_12527",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "arquivo": "02_LEGISLACAO\\LAI_12527.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "Manual_Redacao_3_edicao",
+    "url": "https://portaldalegislacao-classico.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+    "arquivo": "03_REFERENCIAS\\Manual_Redacao_3_edicao.pdf",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "Manual_Gestao_Documentos",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestao_documentos_metodologia_arquivo_1ed.pdf",
+    "arquivo": "03_REFERENCIAS\\Manual_Gestao_Documentos.pdf",
+    "status": "baixado",
+    "bytes": 6849568
+  },
+  {
+    "nome": "Mapa_AM_IBGE",
+    "url": "https://geoftp.ibge.gov.br/produtos_educacionais/mapas_tematicos/mapas_do_brasil/mapas_estaduais/politico/amazonas.pdf",
+    "arquivo": "03_REFERENCIAS\\Mapa_AM_IBGE.pdf",
+    "status": "baixado",
+    "bytes": 3814850
+  }
+]

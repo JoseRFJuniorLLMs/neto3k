@@ -1,0 +1,46 @@
+[
+  {
+    "nome": "LDB_Camara",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.pdf",
+    "arquivo": "02_LEGISLACAO\\LDB_Camara.pdf",
+    "status": "baixado"
+  },
+  {
+    "nome": "Estatuto_AM_diario",
+    "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/1986/11/5974",
+    "arquivo": "02_LEGISLACAO\\Estatuto_AM_diario.html",
+    "status": "baixado"
+  },
+  {
+    "nome": "PCCR_SEDUC_diario",
+    "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2013/11/7339",
+    "arquivo": "02_LEGISLACAO\\PCCR_SEDUC_diario.html",
+    "status": "baixado"
+  },
+  {
+    "nome": "Manual_Redacao_pagina",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html",
+    "arquivo": "03_REFERENCIAS\\Manual_Redacao_pagina.html",
+    "status": "falhou",
+    "erro": "Remote end closed connection without response"
+  },
+  {
+    "nome": "Estudos_Geografia_AM_registro",
+    "url": "https://zenodo.org/api/records/15499533",
+    "arquivo": "03_REFERENCIAS\\Estudos_Geografia_AM_registro.json",
+    "status": "falhou",
+    "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+    "nome": "Guia_Alimentar",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+    "arquivo": "03_REFERENCIAS\\Guia_Alimentar.pdf",
+    "status": "baixado"
+  },
+  {
+    "nome": "LDB_Camara_pagina",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html",
+    "arquivo": "02_LEGISLACAO\\LDB_Camara_pagina.html",
+    "status": "baixado"
+  }
+]

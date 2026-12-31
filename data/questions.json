@@ -5584,5 +5584,523 @@
     ],
     "answer": 2,
     "explanation": "A assinatura digital garante autenticidade e integridade: qualquer alteração posterior invalida a verificação."
+  },
+  {
+    "id": "Q400",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 26 da LDB, os currículos da educação básica devem ter:",
+    "options": [
+      "base nacional comum curricular e parte diversificada",
+      "grade única nacional, sem parte diversificada",
+      "definição exclusiva por decreto municipal",
+      "apenas disciplinas definidas pela União",
+      "somente conteúdos escolhidos por cada aluno"
+    ],
+    "answer": 0,
+    "explanation": "O art. 26 da LDB prevê base nacional comum, complementada em cada sistema e estabelecimento por parte diversificada."
+  },
+  {
+    "id": "Q401",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 32 da LDB, o ensino fundamental obrigatório tem duração de:",
+    "options": [
+      "6 anos",
+      "9 anos",
+      "10 anos",
+      "5 anos",
+      "8 anos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 32 da LDB estabelece o ensino fundamental obrigatório com duração de 9 anos."
+  },
+  {
+    "id": "Q402",
+    "subject": "Legislação do Amazonas",
+    "question": "De acordo com o art. 58 da LDB, a educação especial é oferecida:",
+    "options": [
+      "sem atendimento educacional especializado",
+      "somente em instituições privadas",
+      "preferencialmente na rede regular de ensino",
+      "exclusivamente em escolas isoladas",
+      "apenas no ensino superior"
+    ],
+    "answer": 2,
+    "explanation": "O art. 58 da LDB define a educação especial como modalidade oferecida preferencialmente na rede regular."
+  },
+  {
+    "id": "Q403",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 13 da LDB, incumbe aos docentes, entre outras atribuições:",
+    "options": [
+      "aprovar o orçamento estadual",
+      "emitir portarias de vacância",
+      "gerir o protocolo central do órgão",
+      "zelar pela aprendizagem dos alunos",
+      "homologar licitações"
+    ],
+    "answer": 3,
+    "explanation": "O art. 13, III, da LDB incumbe aos docentes zelar pela aprendizagem dos alunos."
+  },
+  {
+    "id": "Q404",
+    "subject": "Legislação do Amazonas",
+    "question": "A educação infantil é a primeira etapa da:",
+    "options": [
+      "educação superior",
+      "educação de jovens e adultos",
+      "educação profissional",
+      "pós-graduação",
+      "educação básica"
+    ],
+    "answer": 4,
+    "explanation": "A LDB estrutura a educação básica com a educação infantil como primeira etapa (arts. 21 e 29)."
+  },
+  {
+    "id": "Q405",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 37 da LDB, a educação de jovens e adultos destina-se àqueles que não tiveram acesso ou continuidade de estudos no ensino fundamental e médio:",
+    "options": [
+      "na idade própria",
+      "apenas na rede privada",
+      "somente após a maioridade penal",
+      "exclusivamente em cursos livres",
+      "após a aposentadoria"
+    ],
+    "answer": 0,
+    "explanation": "O art. 37 da LDB destina a EJA a quem não teve acesso ou continuidade na idade própria."
+  },
+  {
+    "id": "Q406",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 3º do ECA, a criança e o adolescente gozam de todos os direitos fundamentais inerentes à:",
+    "options": [
+      "categoria profissional",
+      "pessoa humana",
+      "condição de contribuinte",
+      "cidadania ativa",
+      "maioridade civil"
+    ],
+    "answer": 1,
+    "explanation": "O art. 3º do ECA assegura os direitos fundamentais inerentes à pessoa humana."
+  },
+  {
+    "id": "Q407",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 53 do ECA, no direito à educação assegura-se à criança e ao adolescente:",
+    "options": [
+      "acesso apenas à rede privada",
+      "cobrança de taxa de matrícula",
+      "igualdade de condições para o acesso e permanência na escola",
+      "exclusão por indisciplina sem processo",
+      "transferência compulsória sem motivação"
+    ],
+    "answer": 2,
+    "explanation": "O art. 53, I, do ECA assegura igualdade de condições para acesso e permanência na escola."
+  },
+  {
+    "id": "Q408",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 131 do ECA, o Conselho Tutelar é órgão:",
+    "options": [
+      "jurisdicional, integrante do Poder Judiciário",
+      "policial, subordinado à delegacia",
+      "vinculado ao Tribunal de Justiça",
+      "permanente e autônomo, não jurisdicional",
+      "temporário, criado apenas em ano eleitoral"
+    ],
+    "answer": 3,
+    "explanation": "O art. 131 do ECA define o Conselho Tutelar como órgão permanente e autônomo, não jurisdicional."
+  },
+  {
+    "id": "Q409",
+    "subject": "Legislação do Amazonas",
+    "question": "Pelo art. 53, parágrafo único, do ECA, é direito dos pais ou responsáveis ter ciência do processo pedagógico e participar da definição das:",
+    "options": [
+      "condenações criminais",
+      "alíquotas tributárias",
+      "licitações da secretaria",
+      "nomeações para cargos em comissão",
+      "propostas educacionais"
+    ],
+    "answer": 4,
+    "explanation": "O ECA assegura aos pais ciência do processo pedagógico e participação na definição das propostas educacionais."
+  },
+  {
+    "id": "Q410",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 55 do ECA, os pais ou responsável têm a obrigação de matricular seus filhos ou pupilos:",
+    "options": [
+      "na rede regular de ensino",
+      "em creche privada",
+      "apenas após os 12 anos",
+      "em escola militar",
+      "exclusivamente em educação a distância"
+    ],
+    "answer": 0,
+    "explanation": "O art. 55 do ECA obriga pais ou responsável a matricular filhos ou pupilos na rede regular de ensino."
+  },
+  {
+    "id": "Q411",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 18 do ECA, é dever de todos velar pela dignidade da criança e do adolescente, pondo-os a salvo de qualquer tratamento:",
+    "options": [
+      "odontológico",
+      "desumano, violento, aterrorizante, vexatório ou constrangedor",
+      "preventivo de saúde",
+      "pedagógico",
+      "administrativo regular"
+    ],
+    "answer": 1,
+    "explanation": "O art. 18 do ECA veda tratamento desumano, violento, aterrorizante, vexatório ou constrangedor."
+  },
+  {
+    "id": "Q412",
+    "subject": "Legislação do Amazonas",
+    "question": "Na LGPD, o princípio da finalidade (art. 6º, I) exige que o tratamento de dados pessoais seja realizado para propósitos:",
+    "options": [
+      "genéricos e futuros",
+      "sigilosos para o titular",
+      "legítimos, específicos, explícitos e informados ao titular",
+      "exclusivamente comerciais",
+      "definidos depois da coleta"
+    ],
+    "answer": 2,
+    "explanation": "O art. 6º, I, da LGPD exige propósitos legítimos, específicos, explícitos e informados ao titular."
+  },
+  {
+    "id": "Q413",
+    "subject": "Legislação do Amazonas",
+    "question": "Entre os direitos do titular previstos no art. 18 da LGPD está:",
+    "options": [
+      "a revogação de leis de proteção de dados",
+      "o perdão automático de multas",
+      "a exclusão de registros públicos obrigatórios",
+      "o acesso aos dados pessoais tratados",
+      "o acesso a dados pessoais de terceiros"
+    ],
+    "answer": 3,
+    "explanation": "O art. 18 da LGPD assegura ao titular, entre outros, confirmação do tratamento e acesso aos dados."
+  },
+  {
+    "id": "Q414",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 23 da LGPD, o tratamento de dados pessoais por pessoas jurídicas de direito público deve atender à sua:",
+    "options": [
+      "reserva de mercado",
+      "publicidade eleitoral",
+      "lucratividade",
+      "concorrência com o setor privado",
+      "finalidade pública"
+    ],
+    "answer": 4,
+    "explanation": "O art. 23 da LGPD vincula o tratamento pelo poder público ao atendimento da finalidade pública."
+  },
+  {
+    "id": "Q415",
+    "subject": "Legislação do Amazonas",
+    "question": "Na LAI, indeferido o pedido de acesso à informação, o interessado pode interpor recurso no prazo de:",
+    "options": [
+      "10 dias",
+      "5 dias",
+      "3 dias",
+      "30 dias",
+      "60 dias"
+    ],
+    "answer": 0,
+    "explanation": "O art. 15 da LAI prevê recurso em 10 dias contra o indeferimento de acesso."
+  },
+  {
+    "id": "Q416",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 24 da LAI, a informação imprescindível à segurança da sociedade ou do Estado pode ser classificada como:",
+    "options": [
+      "confidencial ou privada",
+      "ultrassecreta, secreta ou reservada",
+      "interna ou externa",
+      "corrente ou morta",
+      "pública ou pessoal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 24 da LAI prevê os graus ultrassecreto, secreto e reservado."
+  },
+  {
+    "id": "Q417",
+    "subject": "Legislação do Amazonas",
+    "question": "O acesso à informação previsto no art. 7º da LAI compreende o direito de obter, entre outros:",
+    "options": [
+      "dados bancários privados de terceiros",
+      "pareceres sigilosos sem base legal",
+      "orientação sobre procedimentos e sobre a autenticidade das informações",
+      "acesso irrestrito a informações pessoais",
+      "cópia de senhas de servidores"
+    ],
+    "answer": 2,
+    "explanation": "O art. 7º da LAI inclui orientação sobre procedimentos de acesso e autenticidade das informações."
+  },
+  {
+    "id": "Q418",
+    "subject": "Legislação do Amazonas",
+    "question": "Segundo o art. 205 da Constituição Federal, a educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração:",
+    "options": [
+      "da Receita Federal",
+      "apenas dos municípios",
+      "exclusiva da iniciativa privada",
+      "da sociedade",
+      "da Justiça Eleitoral"
+    ],
+    "answer": 3,
+    "explanation": "O art. 205 da CF/88 prevê colaboração da sociedade na promoção da educação."
+  },
+  {
+    "id": "Q419",
+    "subject": "Legislação do Amazonas",
+    "question": "Conforme o art. 206, I, da Constituição Federal, o ensino será ministrado com base na igualdade de condições para:",
+    "options": [
+      "a escolha de cargos em comissão",
+      "o ingresso na magistratura",
+      "o pagamento de mensalidade",
+      "o concurso de remoção de servidores",
+      "o acesso e permanência na escola"
+    ],
+    "answer": 4,
+    "explanation": "O art. 206, I, da CF/88 estabelece igualdade de condições para acesso e permanência na escola."
+  },
+  {
+    "id": "Q420",
+    "subject": "Legislação do Amazonas",
+    "question": "São formas de vacância de cargo público, EXCETO:",
+    "options": [
+      "readaptação",
+      "exoneração",
+      "demissão",
+      "falecimento",
+      "aposentadoria"
+    ],
+    "answer": 0,
+    "explanation": "Readaptação é forma de provimento/investidura em cargo compatível, não de vacância."
+  },
+  {
+    "id": "Q421",
+    "subject": "Legislação do Amazonas",
+    "question": "No regime disciplinar estatutário, a penalidade mais grave aplicável ao servidor é:",
+    "options": [
+      "a repreensão",
+      "a demissão",
+      "a suspensão",
+      "a multa de trânsito",
+      "a advertência"
+    ],
+    "answer": 1,
+    "explanation": "A demissão é a penalidade disciplinar mais grave, com desligamento do cargo."
+  },
+  {
+    "id": "Q422",
+    "subject": "Conhecimentos Específicos",
+    "question": "São atividades típicas do setor de protocolo, EXCETO:",
+    "options": [
+      "distribuir documentos aos setores",
+      "controlar a tramitação",
+      "julgar o mérito de processos judiciais",
+      "receber e registrar documentos",
+      "autuar processos"
+    ],
+    "answer": 2,
+    "explanation": "Protocolo recebe, registra, autua e distribui; não julga mérito judicial."
+  },
+  {
+    "id": "Q423",
+    "subject": "Conhecimentos Específicos",
+    "question": "Diante de reclamação de cidadão sobre documento não localizado, a conduta adequada do assistente é:",
+    "options": [
+      "pedir que o cidadão volte outro dia sem protocolo",
+      "ignorar o usuário até ele desistir",
+      "culpar outro setor sem verificar",
+      "registrar a ocorrência, verificar o sistema e informar prazo e canal de retorno",
+      "encerrar o atendimento sem registro"
+    ],
+    "answer": 3,
+    "explanation": "Boa prática de atendimento: registrar, verificar, informar prazo/canal e manter rastreabilidade."
+  },
+  {
+    "id": "Q424",
+    "subject": "Português",
+    "question": "O acento indicativo de crase é, em regra, proibido antes de:",
+    "options": [
+      "locuções adverbiais femininas",
+      "horas exatas determinadas",
+      "expressão 'à moda de'",
+      "substantivos femininos determinados",
+      "palavras masculinas"
+    ],
+    "answer": 4,
+    "explanation": "Não ocorre crase antes de palavra masculina, pois não há artigo feminino 'a'."
+  },
+  {
+    "id": "Q425",
+    "subject": "Português",
+    "question": "Na voz passiva sintética (com 'se'), o verbo deve concordar com:",
+    "options": [
+      "o sujeito paciente",
+      "o adjunto adverbial",
+      "o agente da passiva",
+      "o complemento nominal",
+      "o objeto direto"
+    ],
+    "answer": 0,
+    "explanation": "Ex.: 'Vendem-se casas' — o verbo concorda com o sujeito paciente 'casas'."
+  },
+  {
+    "id": "Q426",
+    "subject": "Informática",
+    "question": "Em planilhas eletrônicas (Excel/Calc), a função que soma valores que atendem a um critério é:",
+    "options": [
+      "MÉDIA",
+      "SOMASE",
+      "SEERRO",
+      "PROCV",
+      "CONT.VALORES"
+    ],
+    "answer": 1,
+    "explanation": "A função SOMASE soma apenas os valores que satisfazem o critério informado."
+  },
+  {
+    "id": "Q427",
+    "subject": "Informática",
+    "question": "A extensão padrão dos documentos de texto do LibreOffice Writer é:",
+    "options": [
+      ".csv",
+      ".xlsx",
+      ".odt",
+      ".pptx",
+      ".exe"
+    ],
+    "answer": 2,
+    "explanation": "O formato aberto padrão do Writer é o OpenDocument Text (.odt)."
+  },
+  {
+    "id": "Q428",
+    "subject": "Informática",
+    "question": "A regra de backup 3-2-1 recomenda, em linhas gerais:",
+    "options": [
+      "1 única cópia no mesmo disco",
+      "nenhuma cópia fora do computador",
+      "apagar os arquivos originais após copiar",
+      "3 cópias, em 2 mídias diferentes, 1 delas fora do local",
+      "guardar todas as cópias na mesma pasta"
+    ],
+    "answer": 3,
+    "explanation": "3 cópias, 2 mídias distintas e 1 fora do local reduzem o risco de perda total."
+  },
+  {
+    "id": "Q429",
+    "subject": "Geo-história do Amazonas",
+    "question": "A Amazônia Legal foi instituída principalmente para fins de:",
+    "options": [
+      "cobrança de pedágio fluvial",
+      "extinção de unidades de conservação",
+      "delimitação de fusos horários",
+      "divisão eleitoral dos municípios",
+      "planejamento e desenvolvimento regional"
+    ],
+    "answer": 4,
+    "explanation": "A Amazônia Legal é recorte de planejamento e políticas de desenvolvimento regional."
+  },
+  {
+    "id": "Q430",
+    "subject": "Conhecimentos Específicos",
+    "question": "A diretriz central do Guia Alimentar para a População Brasileira é priorizar:",
+    "options": [
+      "alimentos in natura ou minimamente processados",
+      "substitutos artificiais de refeições",
+      "bebidas açucaradas",
+      "alimentos ultraprocessados",
+      "refeições prontas embaladas"
+    ],
+    "answer": 0,
+    "explanation": "O Guia Alimentar recomenda basear a alimentação em alimentos in natura ou minimamente processados."
+  },
+  {
+    "id": "Q431",
+    "subject": "Conhecimentos Específicos",
+    "question": "Comer com regularidade e atenção, em ambientes apropriados e, sempre que possível, em companhia, é a recomendação do Guia Alimentar conhecida como:",
+    "options": [
+      "padronização de cardápio",
+      "comensalidade",
+      "triagem alimentar",
+      "indexação de refeições",
+      "vacância nutricional"
+    ],
+    "answer": 1,
+    "explanation": "O Guia Alimentar valoriza a comensalidade: comer com atenção, regularidade e companhia."
+  },
+  {
+    "id": "Q432",
+    "subject": "Legislação do Amazonas",
+    "question": "No âmbito estadual amazonense, a educação como direito social é assegurada pela:",
+    "options": [
+      "Lei das Contravenções Penais",
+      "Consolidação das Leis do Trabalho",
+      "Constituição do Estado do Amazonas",
+      "Lei de Falências",
+      "Lei Orgânica do Município de Manaus"
+    ],
+    "answer": 2,
+    "explanation": "A Constituição do Estado do Amazonas disciplina a educação como direito social no âmbito estadual."
+  },
+  {
+    "id": "Q433",
+    "subject": "Legislação do Amazonas",
+    "question": "No PCCR da SEDUC-AM, a evolução funcional dos servidores observa critérios como:",
+    "options": [
+      "indicação partidária",
+      "ausência de estágio probatório",
+      "antiguidade do município de lotação",
+      "titulação, tempo de serviço e avaliação de desempenho",
+      "sorteio entre os servidores"
+    ],
+    "answer": 3,
+    "explanation": "A progressão no PCCR combina titulação, tempo e avaliação, conforme a Lei nº 3.951/2013."
+  },
+  {
+    "id": "Q434",
+    "subject": "Conhecimentos Específicos",
+    "question": "Ato administrativo vinculado é aquele em que a lei:",
+    "options": [
+      "revoga prazos processuais",
+      "autoriza escolha por preferência pessoal",
+      "permite juízo de conveniência totalmente livre",
+      "dispensa fundamentação legal",
+      "estabelece os requisitos sem margem de escolha ao agente"
+    ],
+    "answer": 4,
+    "explanation": "No ato vinculado, preenchidos os requisitos legais, o agente deve praticar o ato como a lei determina."
+  },
+  {
+    "id": "Q435",
+    "subject": "Conhecimentos Específicos",
+    "question": "A anulação de ato administrativo ilegal produz, em regra, efeitos:",
+    "options": [
+      "ex tunc, retroativos à origem do ato",
+      "somente a partir da decisão judicial transitada em julgado",
+      "ex nunc, apenas futuros",
+      "apenas sobre licitações futuras",
+      "nenhum efeito jurídico"
+    ],
+    "answer": 0,
+    "explanation": "Ato ilegal anulado é desfeito desde a origem: efeitos ex tunc."
+  },
+  {
+    "id": "Q436",
+    "subject": "Conhecimentos Específicos",
+    "question": "A revogação de ato administrativo válido, por motivo de conveniência e oportunidade, compete:",
+    "options": [
+      "à Câmara Municipal",
+      "à própria Administração",
+      "à Defensoria Pública",
+      "à imprensa oficial",
+      "ao Ministério Público, sempre"
+    ],
+    "answer": 1,
+    "explanation": "Revogação é juízo de conveniência e oportunidade da própria Administração sobre ato válido."
   }
 ]

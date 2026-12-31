@@ -1,4 +1,4 @@
-# Neto3K — Simulado SEDUC-AM 2026
+# Eirunepe 3K — Simulado SEDUC-AM 2026
 
 Aplicação web mobile-first para preparação ao cargo de Assistente Técnico da SEDUC-AM, com referência à distribuição informada do Edital 01/2026.
 

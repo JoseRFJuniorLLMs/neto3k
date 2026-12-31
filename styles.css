@@ -19,3 +19,6 @@ body.light .reviewopt{background:#f8fafc;color:#334155;border-color:#d8e0ea}
 body.light .reviewopt.correct{background:#dcfce7;border-color:#16a34a;color:#14532d}
 body.light .reviewopt.wrong{background:#ffe4e6;border-color:#e11d48;color:#881337}
 body.light .reviewhead{color:#64748b}
+
+#wimHofBtn{display:block;text-align:center;text-decoration:none;margin:6px 0 14px}
+#wimHofBtn.hidden{display:none}

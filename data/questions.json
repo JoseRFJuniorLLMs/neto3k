@@ -1,0 +1,842 @@
+[
+  {
+    "id": "Q001",
+    "subject": "Português",
+    "question": "Assinale a alternativa em que a concordância verbal está correta.",
+    "options": [
+      "Houveram pedidos.",
+      "Fazem dois anos.",
+      "Existem documentos pendentes.",
+      "A maioria chegaram.",
+      "Deve haverem vagas."
+    ],
+    "answer": 2,
+    "explanation": "O verbo existir concorda com o sujeito: existem documentos."
+  },
+  {
+    "id": "Q002",
+    "subject": "Português",
+    "question": "Em “Embora estivesse cansado, concluiu a tarefa”, a conjunção expressa:",
+    "options": [
+      "causa",
+      "concessão",
+      "condição",
+      "finalidade",
+      "conclusão"
+    ],
+    "answer": 1,
+    "explanation": "Embora introduz uma oração subordinada adverbial concessiva."
+  },
+  {
+    "id": "Q003",
+    "subject": "Português",
+    "question": "Assinale a frase com uso correto da crase.",
+    "options": [
+      "Entregou o relatório à diretora.",
+      "Chegou à pé.",
+      "Referiu-se à pessoas.",
+      "Começou à estudar.",
+      "De segunda à sexta."
+    ],
+    "answer": 0,
+    "explanation": "A crase ocorre na fusão da preposição a com o artigo feminino a."
+  },
+  {
+    "id": "Q004",
+    "subject": "Português",
+    "question": "A palavra “inevitavelmente” é formada por:",
+    "options": [
+      "prefixação",
+      "composição",
+      "derivação sufixal",
+      "abreviação",
+      "derivação regressiva"
+    ],
+    "answer": 2,
+    "explanation": "O sufixo -mente forma advérbios a partir de adjetivos."
+  },
+  {
+    "id": "Q005",
+    "subject": "Português",
+    "question": "Em “O projeto foi aprovado; portanto, será executado”, portanto indica:",
+    "options": [
+      "oposição",
+      "explicação",
+      "conclusão",
+      "alternância",
+      "proporção"
+    ],
+    "answer": 2,
+    "explanation": "Portanto é conjunção coordenativa conclusiva."
+  },
+  {
+    "id": "Q006",
+    "subject": "Português",
+    "question": "Assinale a pontuação adequada.",
+    "options": [
+      "Os candidatos, chegaram.",
+      "Quando terminou a prova, o fiscal recolheu as folhas.",
+      "O diretor informou que, a reunião foi adiada.",
+      "A escola recebeu, computadores.",
+      "Os alunos que estudaram, passaram."
+    ],
+    "answer": 1,
+    "explanation": "A oração adverbial deslocada para o início é separada por vírgula."
+  },
+  {
+    "id": "Q007",
+    "subject": "Português",
+    "question": "Em “O servidor, que chegou cedo, organizou os arquivos”, a oração entre vírgulas é:",
+    "options": [
+      "adverbial causal",
+      "adjetiva explicativa",
+      "coordenada conclusiva",
+      "substantiva objetiva",
+      "adverbial temporal"
+    ],
+    "answer": 1,
+    "explanation": "A oração caracteriza o antecedente e tem valor explicativo."
+  },
+  {
+    "id": "Q008",
+    "subject": "Português",
+    "question": "Assinale a grafia correta.",
+    "options": [
+      "excessão, análise, privilégio",
+      "exceção, análise, privilégio",
+      "exceção, análize, previlégio",
+      "esceção, análise, privilégio",
+      "excessão, análize, privilégio"
+    ],
+    "answer": 1,
+    "explanation": "As formas corretas são exceção, análise e privilégio."
+  },
+  {
+    "id": "Q009",
+    "subject": "Raciocínio Lógico",
+    "question": "Uma equipe atende 18 pessoas em 3 horas. Mantido o ritmo, quantas atenderá em 5 horas?",
+    "options": [
+      "24",
+      "27",
+      "30",
+      "32",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "18 ÷ 3 = 6 por hora; 6 × 5 = 30."
+  },
+  {
+    "id": "Q010",
+    "subject": "Raciocínio Lógico",
+    "question": "A sequência 3, 7, 15, 31, 63 continua com:",
+    "options": [
+      "95",
+      "111",
+      "127",
+      "129",
+      "135"
+    ],
+    "answer": 2,
+    "explanation": "Multiplica-se por 2 e soma-se 1: 63×2+1=127."
+  },
+  {
+    "id": "Q011",
+    "subject": "Raciocínio Lógico",
+    "question": "Uma senha de três algarismos distintos é formada com 1, 2, 3 e 4. Quantas senhas existem?",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "36",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "Arranjo de 4 elementos tomados 3 a 3: 4×3×2=24."
+  },
+  {
+    "id": "Q012",
+    "subject": "Raciocínio Lógico",
+    "question": "Se 40% de um grupo de 50 pessoas faltaram, quantas compareceram?",
+    "options": [
+      "10",
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "40% de 50 são 20 ausentes; compareceram 50−20=30."
+  },
+  {
+    "id": "Q013",
+    "subject": "Geo-história do Amazonas",
+    "question": "A capital do Amazonas é:",
+    "options": [
+      "Parintins",
+      "Itacoatiara",
+      "Manaus",
+      "Tefé",
+      "Eirunepé"
+    ],
+    "answer": 2,
+    "explanation": "Manaus é a capital do estado."
+  },
+  {
+    "id": "Q014",
+    "subject": "Geo-história do Amazonas",
+    "question": "O auge do ciclo da borracha ocorreu principalmente:",
+    "options": [
+      "século XVI",
+      "final do século XIX e início do XX",
+      "após 1988",
+      "década de 1970",
+      "período colonial inicial"
+    ],
+    "answer": 1,
+    "explanation": "O auge ocorreu entre o final do século XIX e o início do século XX."
+  },
+  {
+    "id": "Q015",
+    "subject": "Geo-história do Amazonas",
+    "question": "O encontro dos rios Negro e Solimões ocorre próximo a:",
+    "options": [
+      "Parintins",
+      "Manaus",
+      "Tefé",
+      "Tabatinga",
+      "Humaitá"
+    ],
+    "answer": 1,
+    "explanation": "O encontro das águas ocorre próximo a Manaus, formando o rio Amazonas."
+  },
+  {
+    "id": "Q016",
+    "subject": "Informática",
+    "question": "O atalho Ctrl+C normalmente executa:",
+    "options": [
+      "colar",
+      "recortar",
+      "copiar",
+      "desfazer",
+      "salvar"
+    ],
+    "answer": 2,
+    "explanation": "Ctrl+C copia; Ctrl+V cola; Ctrl+X recorta."
+  },
+  {
+    "id": "Q017",
+    "subject": "Informática",
+    "question": "A fórmula =SOMA(A1:A5) em uma planilha:",
+    "options": [
+      "calcula média",
+      "soma o intervalo",
+      "conta vazias",
+      "retorna maior valor",
+      "ordena dados"
+    ],
+    "answer": 1,
+    "explanation": "SOMA adiciona os valores numéricos do intervalo."
+  },
+  {
+    "id": "Q018",
+    "subject": "Informática",
+    "question": "É uma boa prática de segurança digital:",
+    "options": [
+      "reutilizar senhas",
+      "abrir anexos suspeitos",
+      "compartilhar códigos",
+      "ativar autenticação em dois fatores",
+      "desativar atualizações"
+    ],
+    "answer": 3,
+    "explanation": "A autenticação em dois fatores adiciona uma camada de proteção."
+  },
+  {
+    "id": "Q019",
+    "subject": "Legislação do Amazonas",
+    "question": "O princípio da legalidade na administração pública determina que o agente:",
+    "options": [
+      "aja por preferência pessoal",
+      "atue conforme autorização e limites legais",
+      "afaste a lei por conveniência",
+      "obedeça apenas ordens verbais",
+      "dispense motivação"
+    ],
+    "answer": 1,
+    "explanation": "A atuação administrativa está vinculada à lei."
+  },
+  {
+    "id": "Q020",
+    "subject": "Legislação do Amazonas",
+    "question": "O regime jurídico dos servidores disciplina principalmente:",
+    "options": [
+      "propaganda pública",
+      "direitos, deveres e responsabilidades funcionais",
+      "normas eleitorais",
+      "contratos privados",
+      "relações comerciais"
+    ],
+    "answer": 1,
+    "explanation": "O regime jurídico organiza a relação funcional e suas responsabilidades."
+  },
+  {
+    "id": "Q021",
+    "subject": "Conhecimentos Específicos",
+    "question": "No atendimento a cidadão irritado, a conduta adequada é:",
+    "options": [
+      "interromper",
+      "responder no mesmo tom",
+      "ouvir com atenção e orientar conforme as normas",
+      "prometer resultado",
+      "ignorar"
+    ],
+    "answer": 2,
+    "explanation": "Escuta ativa e respeito ajudam a resolver a demanda sem extrapolar competências."
+  },
+  {
+    "id": "Q022",
+    "subject": "Conhecimentos Específicos",
+    "question": "A finalidade do protocolo administrativo é:",
+    "options": [
+      "eliminar documentos",
+      "registrar e controlar recebimento e tramitação",
+      "substituir decisão",
+      "impedir consulta",
+      "dispensar classificação"
+    ],
+    "answer": 1,
+    "explanation": "O protocolo assegura registro, rastreabilidade e controle documental."
+  },
+  {
+    "id": "Q023",
+    "subject": "Conhecimentos Específicos",
+    "question": "Arquivo corrente reúne documentos:",
+    "options": [
+      "sem valor",
+      "de uso frequente pela unidade",
+      "destinados à eliminação",
+      "permanentes apenas",
+      "exclusivamente históricos"
+    ],
+    "answer": 1,
+    "explanation": "Documentos correntes são consultados frequentemente."
+  },
+  {
+    "id": "Q024",
+    "subject": "Conhecimentos Específicos",
+    "question": "A redação oficial prioriza:",
+    "options": [
+      "linguagem rebuscada",
+      "clareza, concisão, impessoalidade e padronização",
+      "abreviações informais",
+      "opinião pessoal",
+      "ambiguidade"
+    ],
+    "answer": 1,
+    "explanation": "A comunicação oficial deve ser clara, objetiva e impessoal."
+  },
+  {
+    "id": "Q025",
+    "subject": "Conhecimentos Específicos",
+    "question": "Dados pessoais em documento institucional devem ser:",
+    "options": [
+      "divulgados livremente",
+      "tratados para finalidade legítima com acesso restrito",
+      "usados em contas pessoais",
+      "enviados a qualquer solicitante",
+      "publicados em mural"
+    ],
+    "answer": 1,
+    "explanation": "O tratamento exige finalidade, necessidade e segurança."
+  },
+  {
+    "id": "Q026",
+    "subject": "Conhecimentos Específicos",
+    "question": "A tabela de temporalidade define:",
+    "options": [
+      "salários",
+      "prazos de guarda e destinação documental",
+      "horários",
+      "lotação",
+      "layout"
+    ],
+    "answer": 1,
+    "explanation": "A tabela define guarda e destinação dos documentos."
+  },
+  {
+    "id": "Q027",
+    "subject": "Conhecimentos Específicos",
+    "question": "Uma ata serve para:",
+    "options": [
+      "registrar ocorrências e deliberações de reunião",
+      "substituir edital",
+      "fazer propaganda",
+      "autorizar despesa",
+      "eliminar pauta"
+    ],
+    "answer": 0,
+    "explanation": "A ata documenta assuntos e decisões de reunião."
+  },
+  {
+    "id": "Q028",
+    "subject": "Conhecimentos Específicos",
+    "question": "O inventário de materiais permite:",
+    "options": [
+      "planejar só compras",
+      "verificar quantidades e condições dos bens",
+      "substituir contas",
+      "dispensar conferência",
+      "descartar sem avaliação"
+    ],
+    "answer": 1,
+    "explanation": "O inventário confronta registros com a existência e o estado dos bens."
+  },
+  {
+    "id": "Q029",
+    "subject": "Conhecimentos Específicos",
+    "question": "A impessoalidade impede:",
+    "options": [
+      "urbanidade",
+      "promoção pessoal e favorecimento indevido",
+      "transparência legítima",
+      "isonomia",
+      "motivação"
+    ],
+    "answer": 1,
+    "explanation": "A administração não pode servir a interesses ou promoção pessoal."
+  },
+  {
+    "id": "Q030",
+    "subject": "Conhecimentos Específicos",
+    "question": "A eficiência busca:",
+    "options": [
+      "criar etapas desnecessárias",
+      "bons resultados com uso racional dos recursos",
+      "eliminar controles",
+      "favorecer particulares",
+      "dispensar avaliação"
+    ],
+    "answer": 1,
+    "explanation": "Eficiência relaciona resultados e uso adequado dos recursos."
+  },
+  {
+    "id": "Q031",
+    "subject": "Conhecimentos Específicos",
+    "question": "A tramitação processual deve ser:",
+    "options": [
+      "verbal",
+      "rastreável e documentada em canais institucionais",
+      "por contas pessoais",
+      "sem responsáveis",
+      "sem registro"
+    ],
+    "answer": 1,
+    "explanation": "O registro permite acompanhar responsabilidades e prazos."
+  },
+  {
+    "id": "Q032",
+    "subject": "Conhecimentos Específicos",
+    "question": "No trabalho em equipe, recomenda-se:",
+    "options": [
+      "reter informação",
+      "definir responsabilidades e comunicar com clareza",
+      "evitar alinhamento",
+      "transferir tudo",
+      "não registrar decisões"
+    ],
+    "answer": 1,
+    "explanation": "Papéis claros e comunicação reduzem retrabalho."
+  },
+  {
+    "id": "Q033",
+    "subject": "Conhecimentos Específicos",
+    "question": "A publicidade administrativa:",
+    "options": [
+      "torna todo dado irrestrito",
+      "promove transparência respeitando sigilos legais",
+      "dispensa motivação",
+      "autoriza expor senhas",
+      "elimina proteção de dados"
+    ],
+    "answer": 1,
+    "explanation": "A publicidade convive com sigilos legais e proteção de dados."
+  },
+  {
+    "id": "Q034",
+    "subject": "Conhecimentos Específicos",
+    "question": "O controle de correspondência expedida permite:",
+    "options": [
+      "rastrear envio e destinatário",
+      "eliminar comprovantes",
+      "dispensar protocolo",
+      "alterar conteúdo",
+      "evitar registros"
+    ],
+    "answer": 0,
+    "explanation": "O controle comprova e permite rastrear o encaminhamento."
+  },
+  {
+    "id": "Q035",
+    "subject": "Conhecimentos Específicos",
+    "question": "Uma planilha de processos pode conter:",
+    "options": [
+      "senhas",
+      "identificador, responsável, situação e prazo",
+      "dados sem finalidade",
+      "opiniões pessoais",
+      "informações sem atualização"
+    ],
+    "answer": 1,
+    "explanation": "Campos essenciais apoiam o monitoramento; dados devem ser minimizados."
+  },
+  {
+    "id": "Q036",
+    "subject": "Conhecimentos Específicos",
+    "question": "A segregação de funções busca:",
+    "options": [
+      "concentrar etapas",
+      "reduzir riscos distribuindo etapas críticas",
+      "eliminar conferência",
+      "impedir transparência",
+      "dispensar controles"
+    ],
+    "answer": 1,
+    "explanation": "A separação de responsabilidades reduz erros e conflitos."
+  },
+  {
+    "id": "Q037",
+    "subject": "Conhecimentos Específicos",
+    "question": "Ao receber demanda fora da competência do setor, deve-se:",
+    "options": [
+      "descartar",
+      "orientar ou encaminhar ao setor competente",
+      "inventar resposta",
+      "reter indefinidamente",
+      "cobrar taxa"
+    ],
+    "answer": 1,
+    "explanation": "O servidor deve orientar e direcionar a demanda corretamente."
+  },
+  {
+    "id": "Q038",
+    "subject": "Conhecimentos Específicos",
+    "question": "A preservação digital requer:",
+    "options": [
+      "apenas nomear arquivos",
+      "backup, controle de acesso e integridade",
+      "compartilhar senhas",
+      "editar sem histórico",
+      "um único dispositivo"
+    ],
+    "answer": 1,
+    "explanation": "Preservação exige segurança, redundância e integridade."
+  },
+  {
+    "id": "Q039",
+    "subject": "Conhecimentos Específicos",
+    "question": "Um indicador de desempenho deve ser:",
+    "options": [
+      "impossível de medir",
+      "relacionado a objetivo e ter critério definido",
+      "alterado para melhorar números",
+      "baseado em impressão",
+      "sem periodicidade"
+    ],
+    "answer": 1,
+    "explanation": "Indicadores precisam de definição, fonte e periodicidade."
+  },
+  {
+    "id": "Q040",
+    "subject": "Conhecimentos Específicos",
+    "question": "O recebimento de material exige:",
+    "options": [
+      "conferência com pedido e documento fiscal",
+      "aceitação sem inspeção",
+      "entrega sem registro",
+      "descarte de comprovantes",
+      "pagamento sem verificação"
+    ],
+    "answer": 0,
+    "explanation": "A conferência valida o que foi pedido, entregue e documentado."
+  },
+  {
+    "id": "Q041",
+    "subject": "Conhecimentos Específicos",
+    "question": "O atendimento inclusivo pressupõe:",
+    "options": [
+      "barreiras iguais",
+      "respeito às diferenças e adaptações razoáveis",
+      "recusa de prioridade legal",
+      "comunicação inacessível",
+      "discriminação"
+    ],
+    "answer": 1,
+    "explanation": "Acessibilidade e respeito favorecem igualdade de atendimento."
+  },
+  {
+    "id": "Q042",
+    "subject": "Conhecimentos Específicos",
+    "question": "A conferência de documento recebido deve verificar:",
+    "options": [
+      "aparência",
+      "integridade, identificação, anexos e requisitos formais",
+      "opinião do remetente",
+      "cor do papel",
+      "somente páginas"
+    ],
+    "answer": 1,
+    "explanation": "A conferência identifica ausência de anexos e inconsistências."
+  },
+  {
+    "id": "Q043",
+    "subject": "Conhecimentos Específicos",
+    "question": "A gestão de tempo melhora com:",
+    "options": [
+      "tudo urgente",
+      "priorização por prazo, impacto e dependências",
+      "ausência de planejamento",
+      "ignorar prazos",
+      "demandas sem responsável"
+    ],
+    "answer": 1,
+    "explanation": "Priorização e acompanhamento apoiam o cumprimento de prazos."
+  },
+  {
+    "id": "Q044",
+    "subject": "Conhecimentos Específicos",
+    "question": "O uso de informação institucional exige:",
+    "options": [
+      "canais autorizados e controle de acesso",
+      "dispositivo pessoal sem proteção",
+      "compartilhar credenciais",
+      "destinatário não verificado",
+      "remover controles"
+    ],
+    "answer": 0,
+    "explanation": "Canais autorizados e controles reduzem vazamentos."
+  },
+  {
+    "id": "Q045",
+    "subject": "Conhecimentos Específicos",
+    "question": "O atendimento escolar deve observar:",
+    "options": [
+      "favorecimento",
+      "isonomia, urbanidade e procedimentos",
+      "ausência de registros",
+      "divulgação de sigilo",
+      "recusa de orientação"
+    ],
+    "answer": 1,
+    "explanation": "O atendimento público deve ser impessoal e respeitoso."
+  },
+  {
+    "id": "Q046",
+    "subject": "Conhecimentos Específicos",
+    "question": "O arquivo intermediário contém documentos:",
+    "options": [
+      "em uso diário",
+      "pouco consultados, aguardando destinação",
+      "sem registro",
+      "de eliminação imediata sempre",
+      "exclusivamente digitais"
+    ],
+    "answer": 1,
+    "explanation": "Documentos intermediários aguardam eliminação ou recolhimento permanente."
+  },
+  {
+    "id": "Q047",
+    "subject": "Conhecimentos Específicos",
+    "question": "A classificação documental organiza documentos conforme:",
+    "options": [
+      "cor da pasta",
+      "funções e atividades que os produziram",
+      "preferência do servidor",
+      "tamanho",
+      "ordem aleatória"
+    ],
+    "answer": 1,
+    "explanation": "A classificação reflete funções e atividades institucionais."
+  },
+  {
+    "id": "Q048",
+    "subject": "Conhecimentos Específicos",
+    "question": "O princípio da moralidade exige:",
+    "options": [
+      "legalidade apenas formal",
+      "conduta ética, leal e proba",
+      "vantagem pessoal",
+      "sigilo de todo ato",
+      "favorecimento"
+    ],
+    "answer": 1,
+    "explanation": "Moralidade exige padrões éticos na atuação administrativa."
+  },
+  {
+    "id": "Q049",
+    "subject": "Conhecimentos Específicos",
+    "question": "Uma comunicação clara às famílias deve:",
+    "options": [
+      "usar jargão",
+      "ser objetiva, acessível e respeitosa",
+      "expor terceiros",
+      "prometer decisão alheia",
+      "omitir prazos"
+    ],
+    "answer": 1,
+    "explanation": "A comunicação pública deve ser compreensível e correta."
+  },
+  {
+    "id": "Q050",
+    "subject": "Conhecimentos Específicos",
+    "question": "O controle de acesso a sistemas deve seguir:",
+    "options": [
+      "senha compartilhada",
+      "perfis compatíveis com atribuições",
+      "conta genérica",
+      "acesso irrestrito",
+      "senha anotada publicamente"
+    ],
+    "answer": 1,
+    "explanation": "Privilégio mínimo limita acesso ao necessário para a função."
+  },
+  {
+    "id": "Q051",
+    "subject": "Conhecimentos Específicos",
+    "question": "O recebimento de processo deve gerar:",
+    "options": [
+      "registro de entrada e identificação",
+      "eliminação de capa",
+      "circulação informal",
+      "ausência de protocolo",
+      "alteração do conteúdo"
+    ],
+    "answer": 0,
+    "explanation": "O registro formal permite rastrear entrada e tramitação."
+  },
+  {
+    "id": "Q052",
+    "subject": "Conhecimentos Específicos",
+    "question": "A organização de reunião administrativa deve prever:",
+    "options": [
+      "pauta, participantes e registro das decisões",
+      "somente conversa informal",
+      "ausência de objetivo",
+      "decisões sem registro",
+      "convocação secreta"
+    ],
+    "answer": 0,
+    "explanation": "Pauta e registro dão foco e memória institucional."
+  },
+  {
+    "id": "Q053",
+    "subject": "Conhecimentos Específicos",
+    "question": "O uso de correio eletrônico institucional deve:",
+    "options": [
+      "encaminhar dados sensíveis sem cuidado",
+      "verificar destinatários e anexos antes do envio",
+      "compartilhar senha",
+      "usar assunto vazio",
+      "abrir links suspeitos"
+    ],
+    "answer": 1,
+    "explanation": "Conferir destinatário e anexos evita incidentes e exposição indevida."
+  },
+  {
+    "id": "Q054",
+    "subject": "Conhecimentos Específicos",
+    "question": "A prestação de informações ao cidadão deve:",
+    "options": [
+      "ser sempre negada",
+      "observar transparência, prazos e hipóteses legais de restrição",
+      "incluir dados de terceiros",
+      "depender de amizade",
+      "ser sem registro"
+    ],
+    "answer": 1,
+    "explanation": "O acesso à informação segue regras de transparência e proteção."
+  },
+  {
+    "id": "Q055",
+    "subject": "Conhecimentos Específicos",
+    "question": "O planejamento de atividades envolve:",
+    "options": [
+      "objetivos, prazos, recursos e responsáveis",
+      "apenas vontade",
+      "ausência de acompanhamento",
+      "metas secretas",
+      "improviso permanente"
+    ],
+    "answer": 0,
+    "explanation": "Planejamento define o que será feito, por quem, quando e com quais recursos."
+  },
+  {
+    "id": "Q056",
+    "subject": "Conhecimentos Específicos",
+    "question": "A conferência de estoque ajuda a:",
+    "options": [
+      "detectar divergências e evitar falta ou excesso",
+      "dispensar compras",
+      "ocultar perdas",
+      "eliminar registros",
+      "evitar inventário"
+    ],
+    "answer": 0,
+    "explanation": "A conferência compara estoque físico e registros."
+  },
+  {
+    "id": "Q057",
+    "subject": "Conhecimentos Específicos",
+    "question": "Um documento oficial deve apresentar:",
+    "options": [
+      "identificação e conteúdo claro",
+      "gírias",
+      "abreviações obscuras",
+      "opiniões sem base",
+      "dados inventados"
+    ],
+    "answer": 0,
+    "explanation": "Identificação e clareza são elementos essenciais da comunicação oficial."
+  },
+  {
+    "id": "Q058",
+    "subject": "Conhecimentos Específicos",
+    "question": "O tratamento respeitoso no serviço público inclui:",
+    "options": [
+      "discriminação",
+      "urbanidade e atenção sem favorecimentos",
+      "priorizar conhecidos",
+      "expor reclamações",
+      "ignorar acessibilidade"
+    ],
+    "answer": 1,
+    "explanation": "Urbanidade e isonomia devem orientar o atendimento."
+  },
+  {
+    "id": "Q059",
+    "subject": "Conhecimentos Específicos",
+    "question": "O backup periódico tem como objetivo:",
+    "options": [
+      "aumentar tamanho de arquivos",
+      "permitir recuperação após perda ou incidente",
+      "substituir senha",
+      "publicar documentos",
+      "eliminar antivírus"
+    ],
+    "answer": 1,
+    "explanation": "Cópias de segurança permitem restaurar dados."
+  },
+  {
+    "id": "Q060",
+    "subject": "Conhecimentos Específicos",
+    "question": "A avaliação documental identifica:",
+    "options": [
+      "valor e destinação dos documentos",
+      "salário do autor",
+      "ordem alfabética",
+      "cor de arquivo",
+      "horário de trabalho"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação determina prazos e destinação com base no valor documental."
+  }
+]
